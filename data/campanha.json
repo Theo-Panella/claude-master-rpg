@@ -1,0 +1,148 @@
+{
+  "titulo": "PLUS ULTRA — Ninguém Vai Te Salvar",
+  "inicio": "2030-02-26T06:30",
+  "data_exame": "2031-02-26T08:00",
+  "inicio_ano_letivo": "2031-04-07T08:00",
+  "local_inicial": "casa_jogador",
+  "escola_padrao": "escola_hinode",
+  "nota_datas": "Datas fictícias: 2030 = Ano Zero (prólogo), 2031 = Ano 1 na U.A. As datas do canon são aproximadas e servem de âncora; o mestre pode deslocá-las poucos dias sem quebrar coerência.",
+  "ferias": [
+    {
+      "nome": "Férias de primavera",
+      "de": "2030-03-25",
+      "ate": "2030-04-06"
+    },
+    {
+      "nome": "Férias de verão",
+      "de": "2030-07-21",
+      "ate": "2030-08-31"
+    },
+    {
+      "nome": "Férias de inverno",
+      "de": "2030-12-24",
+      "ate": "2031-01-07"
+    },
+    {
+      "nome": "Recesso pós-formatura",
+      "de": "2031-03-16",
+      "ate": "2031-04-06"
+    },
+    {
+      "nome": "Férias de verão (U.A.)",
+      "de": "2031-07-21",
+      "ate": "2031-08-14"
+    }
+  ],
+  "agenda_padrao": {
+    "seg": {
+      "madrugada": "sono",
+      "manha": "escola",
+      "tarde": "livre",
+      "noite": "descanso"
+    },
+    "ter": {
+      "madrugada": "sono",
+      "manha": "escola",
+      "tarde": "livre",
+      "noite": "descanso"
+    },
+    "qua": {
+      "madrugada": "sono",
+      "manha": "escola",
+      "tarde": "livre",
+      "noite": "descanso"
+    },
+    "qui": {
+      "madrugada": "sono",
+      "manha": "escola",
+      "tarde": "livre",
+      "noite": "descanso"
+    },
+    "sex": {
+      "madrugada": "sono",
+      "manha": "escola",
+      "tarde": "livre",
+      "noite": "descanso"
+    },
+    "sab": {
+      "madrugada": "sono",
+      "manha": "livre",
+      "tarde": "livre",
+      "noite": "descanso"
+    },
+    "dom": {
+      "madrugada": "sono",
+      "manha": "descanso",
+      "tarde": "livre",
+      "noite": "descanso"
+    }
+  },
+  "oportunidades_iniciais": [
+    {
+      "id": "inscricao_ua",
+      "titulo": "Inscrição no Exame de Admissão da U.A.",
+      "prazo": "2030-12-15T23:59",
+      "visivel": false,
+      "custo": 18000,
+      "define": [
+        "inscrito_ua"
+      ],
+      "descricao": "Inscrições abrem em novembro (evento canônico). Taxa de 18.000¥. Sem inscrição, sem exame. Ninguém vai lembrar o jogador.",
+      "abre": "2030-11-01T09:00"
+    },
+    {
+      "id": "inscricao_shiketsu",
+      "titulo": "Inscrição no Exame do Colégio Shiketsu",
+      "prazo": "2030-12-10T23:59",
+      "visivel": false,
+      "custo": 20000,
+      "define": [
+        "inscrito_shiketsu"
+      ],
+      "descricao": "Escola de heróis rival da U.A., no oeste. Exige viagem no dia do exame.",
+      "abre": "2030-11-01T09:00"
+    },
+    {
+      "id": "inscricao_ketsubutsu",
+      "titulo": "Inscrição no Exame do Ketsubutsu Academy",
+      "prazo": "2031-01-10T23:59",
+      "visivel": false,
+      "custo": 12000,
+      "define": [
+        "inscrito_ketsubutsu"
+      ],
+      "descricao": "Escola de heróis menos concorrida. Porta dos fundos honesta.",
+      "abre": "2030-11-01T09:00"
+    },
+    {
+      "id": "vaga_konbini",
+      "titulo": "Vaga de meio período na Konbini Tsuchida",
+      "prazo": "2030-03-08T20:00",
+      "visivel": true,
+      "descricao": "Cartaz na porta: procura-se ajudante, noites e fins de semana. Paga 600 ienes/h por fora (menor de idade), no máximo 20h/semana. Se aceito: job set --nome 'Konbini Tsuchida' --local konbini_tsuchida --salario 600"
+    },
+    {
+      "id": "academia_okabe",
+      "titulo": "Treinar na Academia Okabe",
+      "visivel": false,
+      "custo": 0,
+      "descricao": "Academia de boxe decadente. Okabe só aceita quem volta três vezes depois de ser mandado embora. Mensalidade 5.000 ienes. Treinar lá (agenda local treino academia_okabe) rende +25% XP de treino.",
+      "custo_mensal": 5000,
+      "define": [
+        "aluno_okabe"
+      ]
+    },
+    {
+      "id": "cursinho_prep",
+      "titulo": "Cursinho preparatório Rumo à U.A.",
+      "prazo": "2030-04-30T20:00",
+      "visivel": false,
+      "custo": 30000,
+      "descricao": "Cursinho caro com simulados de exame prático. Matrícula 30.000 + 15.000/mês. Estudo rende +50% de notas. Turma cheia de filhos de família rica (Mio Kagawa estuda lá).",
+      "custo_mensal": 15000,
+      "define": [
+        "cursinho_prep"
+      ]
+    }
+  ]
+}

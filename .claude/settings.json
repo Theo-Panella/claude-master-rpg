@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python engine/mha.py:*)",
+      "Bash(python engine/mha.py *)",
+      "Bash(python -m unittest:*)",
+      "Read(data/**)",
+      "Read(saves/**)",
+      "Write(fichas/**)",
+      "Edit(fichas/**)"
+    ],
+    "deny": [
+      "Edit(saves/**)",
+      "Write(saves/**)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {"type": "command", "command": "python engine/mha.py recap --gm", "timeout": 30}
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {"type": "command", "command": "python engine/mha.py hud --gm", "timeout": 15}
+        ]
+      }
+    ]
+  }
+}

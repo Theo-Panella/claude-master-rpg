@@ -1,0 +1,1098 @@
+[
+ {
+  "id": "endeavor_hosu_caso",
+  "inicio": "2030-03-04T19:00",
+  "titulo": "Endeavor fecha mais um caso",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Endeavor resolve o 3º caso da semana; recorde de prisões continua, mas o nº1 segue fora de alcance.",
+  "descricao": "Lembrete de que o nº2 vive à sombra do nº1."
+ },
+ {
+  "id": "stain_vitima_1",
+  "inicio": "2030-03-19T02:00",
+  "titulo": "Herói morto em beco",
+  "local": "hosu",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Herói de baixo ranking é encontrado morto num beco; corpo tinha cortes precisos. Polícia não comenta.",
+  "descricao": "Stain mata mais um 'falso herói'. A mídia ainda não liga os casos.",
+  "bloqueado_por": [
+   "stain_preso"
+  ]
+ },
+ {
+  "id": "mt_lady_estreia",
+  "inicio": "2030-04-15T08:20",
+  "titulo": "Estreia de Mt. Lady",
+  "local": "estacao_musutafu",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Nova heroína Mt. Lady estreia derrubando vilão gigante no viaduto da estação; Kamui Woods 'perde' a captura.",
+  "descricao": "Um vilão gigante ataca o viaduto. Kamui Woods prepara a Prisão de Correntes Laqueadas, mas Mt. Lady rouba a cena com um chute. Midoriya assiste na multidão e anota no caderno.",
+  "gm_nota": "Canon: mesmo dia do ataque do Vilão de Lodo (cap. 1), na primeira semana de aulas do ano escolar japonês (começa ~8/abr, após as férias de primavera). Ótimo momento para o jogador ver heróis de perto."
+ },
+ {
+  "id": "lodo_ataca_midoriya",
+  "inicio": "2030-04-15T16:10",
+  "titulo": "Vilão de Lodo ataca Midoriya no túnel",
+  "local": "aldera",
+  "visibilidade": "oculta",
+  "tipo": "canon",
+  "descricao": "No túnel perto da Aldera, o Vilão de Lodo tenta possuir Midoriya. All Might o salva, prende o vilão numa garrafa e, com Midoriya agarrado à perna, revela a forma esquelética. Diz que sem quirk não dá para ser herói.",
+  "bloqueado_por": [
+   "lodo_capturado_antes"
+  ],
+  "define": [
+   "lodo_em_garrafa"
+  ],
+  "se_cancelado": "All Might não perde a garrafa nem o fôlego; o Vilão de Lodo foi neutralizado de outra forma (ou continua solto) e o encontro com Midoriya não acontece naquele dia. All Might segue procurando um sucessor."
+ },
+ {
+  "id": "lodo_captura_bakugo",
+  "inicio": "2030-04-15T17:15",
+  "titulo": "Vilão de Lodo captura Bakugo na rua comercial",
+  "local": "rua_comercial",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Vilão de Lodo faz refém um estudante de 14 anos na Rua Comercial de Tatooin; heróis no local não conseguiam agir até All Might intervir.",
+  "descricao": "A garrafa caiu do bolso de All Might. O lodo agarra Bakugo, explosões incendeiam a rua. Death Arms, Kamui Woods, Backdraft e Mt. Lady não conseguem agir. Midoriya corre sem quirk para salvá-lo. All Might, no limite, resolve com um soco que muda o clima.",
+  "gm_nota": "Se o jogador estiver aqui, pode agir antes de Midoriya. Se for ele quem salva Bakugo, Midoriya talvez não receba a oferta (crie divergência deku_sem_oferta).",
+  "requer": [
+   "lodo_em_garrafa"
+  ],
+  "define": [
+   "deku_ofa_oferta"
+  ],
+  "se_cancelado": "Sem a garrafa, o Vilão de Lodo continua à solta em Musutafu (encontros perigosos) e Midoriya não demonstra a coragem que convence All Might."
+ },
+ {
+  "id": "ofa_oferta",
+  "inicio": "2030-04-15T18:30",
+  "titulo": "All Might oferece One For All a Midoriya",
+  "local": "aldera",
+  "visibilidade": "oculta",
+  "tipo": "canon",
+  "descricao": "Num beco, All Might diz a Midoriya: 'Você também pode ser um herói.' Revela o One For All e oferece treiná-lo.",
+  "requer": [
+   "deku_ofa_oferta"
+  ],
+  "bloqueado_por": [
+   "deku_sem_oferta"
+  ],
+  "define": [
+   "deku_treina_dagobah"
+  ],
+  "se_cancelado": "All Might continua procurando um sucessor. Ele está observando outros jovens corajosos, talvez o jogador."
+ },
+ {
+  "id": "aim_to_pass_inicio",
+  "inicio": "2030-04-17T06:00",
+  "titulo": "Começa o 'Plano Aim to Pass' na praia Dagobah",
+  "local": "praia_dagobah",
+  "visibilidade": "oculta",
+  "tipo": "canon",
+  "descricao": "Midoriya começa a limpar a praia Dagobah como treino, sob supervisão de Toshinori Yagi (forma magra). Cerca de 10 meses de treino brutal, de abril a fevereiro.",
+  "gm_nota": "Canon: o treino começa dois dias após o encontro (cap. 2).",
+  "requer": [
+   "deku_treina_dagobah"
+  ]
+ },
+ {
+  "id": "stain_vitima_2",
+  "inicio": "2030-05-22T01:30",
+  "titulo": "Segundo herói morto da temporada",
+  "local": "hosu",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Mais um herói morto com cortes; internautas começam a falar em 'Herói Assassino'.",
+  "descricao": "Stain segue sua cruzada.",
+  "bloqueado_por": [
+   "stain_preso"
+  ]
+ },
+ {
+  "id": "hawks_recorde",
+  "inicio": "2030-06-12T12:00",
+  "titulo": "Hawks bate recorde de velocidade de resolução",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Hawks, o 'herói rápido demais', fecha 12 casos antes do almoço em Fukuoka. 'Heróis deveriam ter tempo livre', brinca.",
+  "descricao": "Flavor. Hawks já trabalha secretamente para a Comissão."
+ },
+ {
+  "id": "billboard_verao_2030",
+  "inicio": "2030-06-28T19:00",
+  "titulo": "Hero Billboard Chart de meio de ano",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Hero Billboard Chart: All Might segue nº1; Hawks sobe uma posição, Endeavor reclama nos bastidores.",
+  "descricao": "Chart semestral: All Might no topo, Endeavor nº2 e Hawks em ascensão. Best Jeanist estável.",
+  "gm_nota": "Periodicidade semestral é suposição de jogo coerente com billboard.json."
+ },
+ {
+  "id": "overhaul_experimentos",
+  "inicio": "2030-07-01T00:00",
+  "titulo": "Overhaul intensifica experimentos",
+  "local": "kamino",
+  "visibilidade": "oculta",
+  "tipo": "canon",
+  "descricao": "No complexo do Shie Hassaikai, Overhaul usa o sangue de uma menina (Eri, ~5 anos) para produzir balas que destroem quirks. Rumores de 'balas anti-quirk' no mercado negro.",
+  "gm_nota": "Canon: Eri está sob custódia de Overhaul há bastante tempo; as balas só ficam prontas perto do arco. O local 'kamino' é só o ponto disponível mais próximo.",
+  "define": [
+   "balas_antiquirk_existem"
+  ]
+ },
+ {
+  "id": "stain_vitima_3",
+  "inicio": "2030-07-24T03:00",
+  "titulo": "Herói morto durante patrulha noturna",
+  "local": "hosu",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Terceiro herói assassinado com cortes precisos; polícia pede a heróis que evitem patrulhas solitárias em Hosu.",
+  "descricao": "Stain deixa uma mensagem cortada no pavimento: 'Heróis falsos'.",
+  "bloqueado_por": [
+   "stain_preso"
+  ]
+ },
+ {
+  "id": "liga_formacao",
+  "inicio": "2030-08-20T22:00",
+  "titulo": "Shigaraki e Kurogiri começam a recrutar",
+  "local": "bar_liga",
+  "visibilidade": "oculta",
+  "tipo": "canon",
+  "descricao": "Sob orientação do 'Mestre' (All For One), Tomura Shigaraki começa a reunir criminosos insatisfeitos. Kurogiri abre portais para os recrutados.",
+  "gm_nota": "Canon: a Liga é bem recente (~8 meses) quando ataca a USJ; Spinner e outros chegam depois.",
+  "define": [
+   "liga_recrutando"
+  ]
+ },
+ {
+  "id": "stain_vitima_4",
+  "inicio": "2030-09-15T03:00",
+  "titulo": "Herói sobrevivente fica paraplégico",
+  "local": "hosu",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Herói atacado em Hosu sobrevive, mas não voltará a andar. 'Ele disse que eu não merecia o título', relata.",
+  "descricao": "Stain deixa uma vítima viva de propósito.",
+  "bloqueado_por": [
+   "stain_preso"
+  ]
+ },
+ {
+  "id": "nighteye_investiga_shie",
+  "inicio": "2030-09-28T10:00",
+  "titulo": "Nighteye observa o Shie Hassaikai",
+  "local": "tokyo_centro",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "O ex-sidekick de All Might começa a reunir indícios de que a yakuza Shie Hassaikai esconde algo grave. Sem provas, a polícia não age.",
+  "gm_nota": "Fundo que sustenta a operação de setembro/2031. Pode virar pista de rumor."
+ },
+ {
+  "id": "regras_vigilantes",
+  "inicio": "2030-10-03T09:00",
+  "titulo": "Comissão endurece punição a vigilantes",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Comissão de Segurança Pública anuncia penas maiores para vigilantes: 'Uso de quirk sem licença é crime, independentemente da intenção.'",
+  "descricao": "Contexto legal para jogadores que agem por conta própria.",
+  "define": [
+   "lei_vigilante_dura"
+  ]
+ },
+ {
+  "id": "inscricoes_ua",
+  "inicio": "2030-11-01T09:00",
+  "titulo": "Abertas as inscrições para o exame da U.A.",
+  "local": "ua_portao",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "U.A. abre inscrições para o exame de admissão; prazo até 15/12. Taxa de 18.000 ienes. Concorrência estimada: 300 candidatos por vaga.",
+  "descricao": "Revele a oportunidade inscricao_ua se o jogador tiver acesso a notícias (opp reveal inscricao_ua).",
+  "gm_nota": "As inscrições de Shiketsu e Ketsubutsu também abrem nesta época (opp reveal).",
+  "define": [
+   "inscricoes_ua_abertas"
+  ]
+ },
+ {
+  "id": "deku_colapso_treino",
+  "inicio": "2030-11-20T05:30",
+  "titulo": "Midoriya desmaia de exaustão na praia",
+  "local": "praia_dagobah",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "Já avançado no plano, Midoriya desmaia de exaustão no meio de uma pilha de lixo. All Might percebe o quanto o corpo dele ainda é frágil e ajusta o treino.",
+  "gm_nota": "Canon: ChronoKeeper e outras linhas de tempo situam um colapso em novembro (cap. 2).",
+  "requer": [
+   "deku_treina_dagobah"
+  ]
+ },
+ {
+  "id": "stain_vitima_5",
+  "inicio": "2030-11-27T02:30",
+  "titulo": "Herói de Tóquio encontrado morto",
+  "local": "hosu",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Mais um herói morto com cortes; vozes na internet começam a chamar o assassino de 'Herói Killer'.",
+  "descricao": "Quinto ataque. Surgem fóruns que defendem Stain.",
+  "bloqueado_por": [
+   "stain_preso"
+  ]
+ },
+ {
+  "id": "billboard_inverno_2030",
+  "inicio": "2030-12-12T19:00",
+  "titulo": "Hero Billboard Chart de fim de ano",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Hero Billboard Chart: All Might permanece nº1; Endeavor nº2; Hawks sobe para nº3.",
+  "descricao": "Chart semestral de inverno, sem mudança no topo."
+ },
+ {
+  "id": "shie_balas_teste",
+  "inicio": "2030-12-18T23:00",
+  "titulo": "Overhaul testa balas num inadimplente",
+  "local": "kamino",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "Um devedor da yakuza vira cobaia. O resultado é uma vítima sem quirk e rumores de balas que 'desligam' habilidades.",
+  "gm_nota": "Pista para rumores de balas anti-quirk no mercado negro.",
+  "requer": [
+   "balas_antiquirk_existem"
+  ]
+ },
+ {
+  "id": "exame_recomendacao",
+  "inicio": "2031-01-20T09:00",
+  "titulo": "Exame por recomendação da U.A.",
+  "local": "ua_campus",
+  "visibilidade": "oculta",
+  "tipo": "canon",
+  "descricao": "Poucos recomendados (entre eles Todoroki, Yaoyorozu e Inasa Yoarashi) fazem o exame por recomendação. Inasa fica em 1º, mas recusa a vaga após um olhar de Todoroki.",
+  "gm_nota": "Canon: a data exata não é dada. Colocado em janeiro, antes do exame geral.",
+  "define": [
+   "todoroki_aprovado",
+   "yaoyorozu_aprovada"
+  ]
+ },
+ {
+  "id": "stain_vitima_6",
+  "inicio": "2031-01-30T01:00",
+  "titulo": "Herói morto em Hosu logo após festas",
+  "local": "hosu",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Polícia confirma ligação entre ataques a heróis e sugere serial killer; Endeavor assume a investigação.",
+  "descricao": "Stain continua. A mídia, enfim, liga os casos.",
+  "bloqueado_por": [
+   "stain_preso"
+  ]
+ },
+ {
+  "id": "praia_limpa",
+  "inicio": "2031-02-25T06:30",
+  "titulo": "Midoriya termina de limpar a praia Dagobah",
+  "local": "praia_dagobah",
+  "visibilidade": "oculta",
+  "tipo": "canon",
+  "descricao": "Antes do prazo, Midoriya grita no topo de uma pilha de lixo ao nascer do sol. All Might chora escondido.",
+  "requer": [
+   "deku_treina_dagobah"
+  ]
+ },
+ {
+  "id": "ofa_transmitido",
+  "inicio": "2031-02-26T06:00",
+  "titulo": "One For All é transmitido",
+  "local": "praia_dagobah",
+  "visibilidade": "oculta",
+  "tipo": "canon",
+  "descricao": "'Coma isto.' All Might entrega um fio de cabelo. Midoriya agora tem um poder que seu corpo mal aguenta.",
+  "requer": [
+   "deku_treina_dagobah"
+  ],
+  "define": [
+   "deku_tem_ofa"
+  ],
+  "se_cancelado": "Midoriya fica sem One For All; faz o exame sem quirk, ou All Might se volta para outro candidato.",
+  "atualiza_npcs": [
+   {
+    "npc": "midoriya",
+    "set": {
+     "tier": "estudante",
+     "nivel": 4,
+     "quirk": {
+      "nome": "One For All",
+      "tipo": "emissor",
+      "descricao": "Poder acumulado de gerações. 100% quebra os ossos de Midoriya.",
+      "maestria": 1,
+      "efeitos": [
+       {
+        "tipo": "fortalecimento",
+        "rank": 9
+       }
+      ],
+      "drawbacks": [
+       {
+        "tipo": "sobrecarga",
+        "rank": 10
+       },
+       {
+        "tipo": "condicao",
+        "rank": 4,
+        "condicao": "ferido"
+       }
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "exame_ua",
+  "inicio": "2031-02-26T08:00",
+  "titulo": "Exame de admissão da U.A.",
+  "local": "ua_ground_beta",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Milhares de candidatos enfrentam o exame da U.A.; candidato destrói o robô gigante de 0 pontos com um único soco.",
+  "descricao": "Prova escrita de manhã; prática à tarde em Ground Beta. Midoriya pontua 0 de vilão e 60 de resgate. Bakugo 77 de vilão.",
+  "gm_nota": "Se o jogador estiver inscrito, use exam start/escrito/fase/resgate/resultado. Canon: 26/fev, mesma manhã da transmissão do OFA."
+ },
+ {
+  "id": "resultados_ua",
+  "inicio": "2031-03-05T10:00",
+  "titulo": "Resultados da U.A.",
+  "local": "ua_campus",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "U.A. divulga aprovados: 36 vagas para o Curso Heroico; 1º lugar com 77 pontos.",
+  "descricao": "Cartas holográficas chegam aos candidatos. All Might anuncia a Midoriya que ele foi aprovado (e que será professor).",
+  "gm_nota": "Canon: resultados cerca de 1 semana após o exame (5/mar). Local trocado de casa_jogador para ua_campus; a carta chega ao jogador pelo motor."
+ },
+ {
+  "id": "formatura_fundamental",
+  "inicio": "2031-03-15T10:00",
+  "titulo": "Formatura do fundamental",
+  "local": "escola_hinode",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "descricao": "Fim de uma era. Quem fica, quem vai, quem desistiu.",
+  "gm_nota": "Segue o calendário escolar japonês (cerimônia em meados de março)."
+ },
+ {
+  "id": "stain_vitima_7",
+  "inicio": "2031-03-27T02:30",
+  "titulo": "Herói de Hosu é morto na véspera do ano letivo",
+  "local": "hosu",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Novo herói assassinado; mensagens anônimas em redes sociais elogiam o 'Herói Killer'.",
+  "descricao": "Stain intensifica o ritmo. Midoriya e a futura 1-A ainda nem sonham com ele.",
+  "bloqueado_por": [
+   "stain_preso"
+  ]
+ },
+ {
+  "id": "ingenium_atacado",
+  "inicio": "2031-04-05T22:40",
+  "titulo": "Ingenium é atacado por Stain",
+  "local": "hosu",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Herói Ingenium é hospitalizado em estado grave após ataque do 'Herói Killer'.",
+  "descricao": "Ingenium, o herói de Tóquio e irmão de Iida, enfrenta Stain e cai gravemente ferido; a medula espinhal é lesada. Iida só saberá nos dias seguintes.",
+  "gm_nota": "Canon: ocorre antes do Festival Esportivo (cap. 45+); data exata estimada para logo antes do ano letivo.",
+  "bloqueado_por": [
+   "stain_preso"
+  ],
+  "define": [
+   "ingenium_ferido"
+  ],
+  "se_cancelado": "Ingenium continua em atividade e a vingança de Iida não tem motivo; o incidente de Hosu perde peso emocional."
+ },
+ {
+  "id": "ua_aula_inaugural",
+  "inicio": "2031-04-07T08:30",
+  "titulo": "Teste de aptidão de Aizawa",
+  "local": "ua_campus",
+  "visibilidade": "oculta",
+  "tipo": "canon",
+  "descricao": "Aizawa pula a cerimônia e aplica o Teste de Aptidão com quirks, ameaçando expulsar o último colocado (blefe lógico). Midoriya quebra o dedo.",
+  "gm_nota": "Canon: 1º dia de aula (cap. 5-7).",
+  "define": [
+   "ano_letivo_ua"
+  ]
+ },
+ {
+  "id": "all_might_professor",
+  "inicio": "2031-04-08T09:00",
+  "titulo": "All Might vira professor da U.A.",
+  "local": "ua_portao",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "ALL MIGHT É O NOVO PROFESSOR DA U.A.! Imprensa acampa no portão.",
+  "descricao": "A mídia cerca a U.A. por dias.",
+  "gm_nota": "Canon: 1ª aula de herói e Combate de Treinamento no mesmo dia.",
+  "requer": [
+   "ano_letivo_ua"
+  ]
+ },
+ {
+  "id": "combate_treino_1a",
+  "inicio": "2031-04-08T14:00",
+  "titulo": "Combate de Treinamento: Deku vs. Bakugo",
+  "local": "ua_ground_beta",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "A 1-A faz o treino de batalha em duplas (Deku e Uraraka vs. Bakugo e Iida).",
+  "gm_nota": "Canon: cap. 7-11.",
+  "requer": [
+   "ano_letivo_ua"
+  ]
+ },
+ {
+  "id": "invasao_portao",
+  "inicio": "2031-04-09T12:30",
+  "titulo": "Portão da U.A. é desintegrado",
+  "local": "ua_portao",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Imprensa invade a U.A. após portão de segurança 'desmoronar'; escola nega falha de segurança.",
+  "descricao": "Shigaraki desintegra o Ultra-Barreira para roubar o cronograma das aulas. A imprensa é a distração.",
+  "gm_nota": "Canon: eleição de representante e invasão da mídia no mesmo dia (cap. 12), uma semana antes da USJ.",
+  "requer": [
+   "ano_letivo_ua",
+   "liga_recrutando"
+  ],
+  "bloqueado_por": [
+   "liga_desmantelada"
+  ],
+  "define": [
+   "liga_tem_cronograma"
+  ],
+  "se_cancelado": "A Liga não obtém o cronograma: o ataque à USJ sofre atraso ou não ocorre como no canon, e a U.A. endurece a segurança."
+ },
+ {
+  "id": "ataque_usj",
+  "inicio": "2031-04-16T13:00",
+  "titulo": "Ataque da Liga dos Vilões à USJ",
+  "local": "usj",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "ATAQUE À U.A.: grupo autodenominado 'Liga dos Vilões' invade instalação de treino; criatura 'Nomu' feita para matar All Might é derrotada.",
+  "descricao": "Kurogiri dispersa a 1-A. Shigaraki, Kurogiri, Nomu e ~70 capangas. Aizawa e Thirteen gravemente feridos. All Might derrota o Nomu com 100 socos de 'Plus Ultra'.",
+  "gm_nota": "Canon: 8 dias úteis após o início das aulas (9 dias corridos após o Teste de Aptidão).",
+  "requer": [
+   "liga_tem_cronograma"
+  ],
+  "bloqueado_por": [
+   "liga_desmantelada"
+  ],
+  "define": [
+   "liga_publica",
+   "usj_ocorreu"
+  ],
+  "se_cancelado": "A Liga continua à sombra (sem liga_publica): sem notícias nacionais e sem pânico; acampamento e Kamino podem não ocorrer como no canon.",
+  "atualiza_npcs": [
+   {
+    "npc": "aizawa",
+    "set": {
+     "local_override": {
+      "local": "hospital_musutafu",
+      "ate": "2031-04-18T08:00"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "festival_esportivo_anuncio",
+  "inicio": "2031-04-18T10:00",
+  "titulo": "U.A. anuncia a data do Festival Esportivo",
+  "local": "ua_campus",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "U.A. mantém o Festival Esportivo: 'Mostraremos que a escola está segura.'",
+  "descricao": "Após o USJ, Nezu garante o festival como prova de segurança. Alunos começam a treinar nos intervalos.",
+  "requer": [
+   "ano_letivo_ua"
+  ]
+ },
+ {
+  "id": "billboard_primavera_2031",
+  "inicio": "2031-04-25T19:00",
+  "titulo": "Hero Billboard Chart de primavera",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Hero Billboard Chart: All Might nº1; Endeavor nº2; Hawks nº3. Edgeshot e Best Jeanist logo atrás.",
+  "descricao": "Chart semestral de primavera, ainda com All Might no topo.",
+  "bloqueado_por": [
+   "all_might_aposentado"
+  ]
+ },
+ {
+  "id": "festival_esportivo",
+  "inicio": "2031-05-05T09:00",
+  "titulo": "Festival Esportivo da U.A.",
+  "local": "ua_campus",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Festival Esportivo da U.A.: audiência nacional supera as Olimpíadas. Bakugo vence acorrentado e furioso.",
+  "descricao": "Corrida de obstáculos, cavalaria, torneio 1x1. Todoroki usa fogo contra Midoriya. Agências observam para ofertas de estágio.",
+  "gm_nota": "Canon: ~3 semanas após o USJ; cai num feriado (Dia das Crianças). Se o jogador estiver na U.A., é a maior chance de relevância do ano.",
+  "requer": [
+   "ano_letivo_ua"
+  ],
+  "define": [
+   "festival_esportivo_ocorreu"
+  ]
+ },
+ {
+  "id": "nomes_de_heroi",
+  "inicio": "2031-05-08T10:00",
+  "titulo": "Nomes de herói e ofertas de estágio",
+  "local": "ua_campus",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "Midnight ajuda a 1-A a escolher codinomes; ofertas de estágio chegam. Midoriya vai com Gran Torino.",
+  "requer": [
+   "festival_esportivo_ocorreu"
+  ]
+ },
+ {
+  "id": "incidente_hosu",
+  "inicio": "2031-05-14T20:30",
+  "titulo": "Incidente de Hosu: Stain é capturado",
+  "local": "hosu",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "HERÓI ASSASSINO STAIN CAPTURADO EM HOSU após ataque de Nomus; Endeavor recebe o crédito.",
+  "descricao": "Iida busca vingança pelo irmão Ingenium. Midoriya e Todoroki intervêm. Stain cai, mas sua ideologia viraliza e inspira a Liga.",
+  "gm_nota": "Canon: 3º dia do estágio, ~1 semana após o Festival. Nomus soltos por Shigaraki na cidade.",
+  "requer": [
+   "festival_esportivo_ocorreu"
+  ],
+  "bloqueado_por": [
+   "stain_preso"
+  ],
+  "define": [
+   "stain_preso",
+   "ideologia_stain_viral"
+  ],
+  "se_cancelado": "Stain continua à solta e mata mais heróis; a ideologia dele cresce em silêncio e a Liga não ganha o selo de Stain.",
+  "atualiza_npcs": [
+   {
+    "npc": "stain",
+    "set": {
+     "status": "preso"
+    }
+   }
+  ]
+ },
+ {
+  "id": "liga_dabi_toga",
+  "inicio": "2031-05-30T23:00",
+  "titulo": "Dabi e Toga se juntam à Liga",
+  "local": "bar_liga",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "Inspirados pelo vídeo de Stain, Dabi e Himiko Toga procuram Shigaraki. Spinner, fã de Stain, consolida o grupo.",
+  "gm_nota": "Canon: recrutamento pouco depois de Hosu (estimativa: ~2 semanas).",
+  "requer": [
+   "ideologia_stain_viral"
+  ],
+  "bloqueado_por": [
+   "liga_desmantelada"
+  ],
+  "define": [
+   "liga_expandida"
+  ]
+ },
+ {
+  "id": "provas_finais",
+  "inicio": "2031-07-03T09:00",
+  "titulo": "Provas finais do 1º trimestre",
+  "local": "ua_campus",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "Teste escrito e prático: alunos enfrentam professores em duplas (Deku e Bakugo vs All Might, etc.).",
+  "gm_nota": "Canon: ~7 semanas após o estágio; antes das férias de verão (começam em 21/jul no jogo).",
+  "requer": [
+   "ano_letivo_ua"
+  ],
+  "define": [
+   "provas_finais_ocorreram"
+  ]
+ },
+ {
+  "id": "shopping_shigaraki",
+  "inicio": "2031-07-12T14:00",
+  "titulo": "Shigaraki conversa com Midoriya no shopping",
+  "local": "shopping_kiyashi",
+  "visibilidade": "oculta",
+  "tipo": "canon",
+  "descricao": "Shigaraki segura o pescoço de Midoriya com quatro dedos e 'conversa' sobre Stain. Uraraka chama a polícia; ele some.",
+  "gm_nota": "Canon: logo após as provas, na compra para o acampamento.",
+  "requer": [
+   "liga_publica",
+   "ideologia_stain_viral"
+  ],
+  "bloqueado_por": [
+   "liga_desmantelada"
+  ],
+  "se_cancelado": "Shigaraki não encontra Midoriya antes do acampamento; a Liga age sem esse contato prévio."
+ },
+ {
+  "id": "acampamento_inicio",
+  "inicio": "2031-07-22T09:00",
+  "titulo": "Início do acampamento de treinamento (Pussycats)",
+  "local": "campo_treino_floresta",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "Classes 1-A e 1-B chegam à floresta; as Wild, Wild Pussycats comandam o treino.",
+  "gm_nota": "Canon: logo após o início das férias. Dura ~1 semana.",
+  "requer": [
+   "ano_letivo_ua"
+  ]
+ },
+ {
+  "id": "acampamento_ataque",
+  "inicio": "2031-07-24T20:00",
+  "titulo": "Vanguarda da Liga ataca o acampamento",
+  "local": "campo_treino_floresta",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Vilões atacam acampamento da U.A.; aluno sequestrado. Pais exigem respostas.",
+  "descricao": "Dabi, Toga, Twice, Mr. Compress, Muscular, Moonfish, Mustard, Spinner, Magne. Bakugo é sequestrado. Pussycat Ragdoll tem o quirk roubado.",
+  "gm_nota": "Canon: noite do 3º dia do acampamento (data estimada).",
+  "requer": [
+   "liga_publica",
+   "liga_expandida"
+  ],
+  "bloqueado_por": [
+   "liga_desmantelada"
+  ],
+  "define": [
+   "bakugo_sequestrado"
+  ],
+  "se_cancelado": "Sem a Liga completa, o acampamento termina sem sequestro: Kamino e a aposentadoria de All Might não ocorrem do jeito canônico."
+ },
+ {
+  "id": "batalha_kamino",
+  "inicio": "2031-07-29T20:30",
+  "titulo": "Batalha de Kamino: fim da era de All Might",
+  "local": "kamino",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "ALL MIGHT VENCE 'ALL FOR ONE' EM KAMINO E SE APOSENTA. 'Agora é a sua vez', diz o Símbolo da Paz, reduzido a pele e osso diante das câmeras.",
+  "descricao": "Invasão do esconderijo. All For One aparece; distrito destruído. Midoriya e amigos resgatam Bakugo. All Might usa as últimas brasas do One For All. Best Jeanist gravemente ferido.",
+  "gm_nota": "Canon: ~5 dias após o sequestro (Midoriya se recupera e o plano de resgate é montado).",
+  "requer": [
+   "bakugo_sequestrado"
+  ],
+  "bloqueado_por": [
+   "afo_capturado_antes"
+  ],
+  "define": [
+   "all_might_aposentado",
+   "afo_preso",
+   "era_pos_simbolo"
+  ],
+  "se_cancelado": "Bakugo não foi raptado (ou AFO já foi capturado): All Might segue ativo como nº1 por mais algum tempo, mas o One For All continua no limite.",
+  "atualiza_npcs": [
+   {
+    "npc": "all_might",
+    "set": {
+     "tier": "civil",
+     "status": "ativo",
+     "notas": "Aposentado após Kamino; sem poder de combate."
+    }
+   },
+   {
+    "npc": "all_for_one",
+    "set": {
+     "status": "preso"
+    }
+   },
+   {
+    "npc": "best_jeanist",
+    "set": {
+     "local_override": {
+      "local": "hospital_musutafu",
+      "ate": "2031-09-30T08:00"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "coletiva_ua_apologia",
+  "inicio": "2031-07-31T11:00",
+  "titulo": "Coletiva: U.A. pede desculpas",
+  "local": "ua_campus",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Direção da U.A. se desculpa diante da imprensa e promete novas medidas de segurança para os alunos.",
+  "descricao": "Aizawa, Nezu e Kan Tsuchiya, em coletiva, lamentam os fatos e prometem medidas de segurança.",
+  "requer": [
+   "all_might_aposentado"
+  ]
+ },
+ {
+  "id": "endeavor_assume_provisorio",
+  "inicio": "2031-08-02T19:00",
+  "titulo": "Endeavor sobe ao posto de nº1 informal",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Com o fim da era de All Might, Endeavor é visto como o novo nº1. Reação pública é fria.",
+  "descricao": "Com a aposentadoria de All Might, Endeavor é reconhecido como o novo nº1 de fato; o chart oficial só sai no outono.",
+  "gm_nota": "O Billboard oficial é o evento billboard_endeavor.",
+  "requer": [
+   "all_might_aposentado"
+  ]
+ },
+ {
+  "id": "visitas_domiciliares",
+  "inicio": "2031-08-04T10:00",
+  "titulo": "Professores visitam as famílias dos alunos",
+  "local": "ua_campus",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "Aizawa e All Might visitam os pais dos alunos da 1-A para explicar as medidas de segurança.",
+  "requer": [
+   "all_might_aposentado"
+  ]
+ },
+ {
+  "id": "hawks_infiltra_liga",
+  "inicio": "2031-08-10T01:00",
+  "titulo": "Hawks infiltra a Liga dos Vilões",
+  "local": "bar_liga",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "A pedido da Comissão, Hawks entra na Liga como agente duplo.",
+  "gm_nota": "Canon: logo após Kamino; a data exata é incerta.",
+  "requer": [
+   "all_might_aposentado"
+  ],
+  "define": [
+   "hawks_infiltrado"
+  ]
+ },
+ {
+  "id": "dormitorios",
+  "inicio": "2031-08-16T10:00",
+  "titulo": "U.A. adota dormitórios (Heights Alliance)",
+  "local": "ua_campus",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Após Kamino, U.A. obriga alunos do curso heroico a morar no campus.",
+  "descricao": "Rotina dos alunos muda: noites no campus.",
+  "gm_nota": "Canon: mudança no fim das férias (retorno às aulas no jogo: 15/ago).",
+  "requer": [
+   "liga_publica"
+  ],
+  "define": [
+   "dormitorios_ua"
+  ],
+  "se_cancelado": "Os alunos continuam morando em casa; U.A. aumenta escoltas, mas não há dormitórios."
+ },
+ {
+  "id": "licenca_provisoria",
+  "inicio": "2031-09-06T08:00",
+  "titulo": "Exame da Licença Provisória",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Exame de licença provisória: 1.540 candidatos, apenas 100 passam a primeira fase.",
+  "descricao": "Bakugo e Todoroki reprovam. Toga se infiltra disfarçada de Camie (Ketsubutsu).",
+  "gm_nota": "Canon: ~3 semanas após os dormitórios (estimativa: 1ª quinzena de setembro).",
+  "requer": [
+   "ano_letivo_ua",
+   "dormitorios_ua"
+  ],
+  "define": [
+   "licencas_emitidas"
+  ]
+ },
+ {
+  "id": "deku_bakugo_round2",
+  "inicio": "2031-09-08T22:00",
+  "titulo": "Deku vs. Bakugo: segundo round",
+  "local": "ua_campus",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "Após o exame, Bakugo desafia Midoriya no campus. Midoriya revela a verdade sobre o One For All.",
+  "gm_nota": "Pode ser reescrito se o jogador estiver no campus.",
+  "requer": [
+   "dormitorios_ua"
+  ]
+ },
+ {
+  "id": "abertura_2o_trimestre",
+  "inicio": "2031-09-10T09:00",
+  "titulo": "Abertura do 2º trimestre e os Três Grandes",
+  "local": "ua_campus",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "Mirio, Nejire e Tamaki apresentam-se à 1-A; Eri ainda não aparece.",
+  "requer": [
+   "dormitorios_ua"
+  ]
+ },
+ {
+  "id": "estagios_shie_anuncio",
+  "inicio": "2031-09-15T10:00",
+  "titulo": "Estágios work-study são anunciados",
+  "local": "ua_campus",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "Aizawa anuncia a modalidade de estágio com agências em apoio. Midoriya vai para a agência de Nighteye.",
+  "requer": [
+   "licencas_emitidas"
+  ]
+ },
+ {
+  "id": "nighteye_reuniao",
+  "inicio": "2031-09-19T20:00",
+  "titulo": "Nighteye reúne heróis sobre a bala anti-quirk",
+  "local": "tokyo_centro",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "Nighteye expõe a investigação do Shie Hassaikai e a existência de balas capazes de destruir quirks. Aizawa e Endeavor participam.",
+  "requer": [
+   "balas_antiquirk_existem"
+  ]
+ },
+ {
+  "id": "raid_shie",
+  "inicio": "2031-09-26T08:30",
+  "titulo": "Invasão do complexo do Shie Hassaikai",
+  "local": "kamino",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Operação conjunta derruba a yakuza Shie Hassaikai; criança resgatada; herói Sir Nighteye morre em combate.",
+  "descricao": "Mirio perde o quirk protegendo Eri. Midoriya usa 100% contínuo graças a Eri. Overhaul é preso; tem os braços destruídos pela Liga na transferência.",
+  "gm_nota": "Canon: ~3 semanas após o exame de licença (estimativa). O local kamino é substituto: o complexo não tem id próprio.",
+  "requer": [
+   "balas_antiquirk_existem"
+  ],
+  "bloqueado_por": [
+   "shie_desmantelada"
+  ],
+  "define": [
+   "overhaul_preso",
+   "eri_resgatada",
+   "shie_desmantelada"
+  ],
+  "se_cancelado": "Overhaul escapa com Eri ou a operação é adiada: balas anti-quirk circulam, Nighteye sobrevive e Mirio mantém o quirk.",
+  "atualiza_npcs": [
+   {
+    "npc": "overhaul",
+    "set": {
+     "status": "preso"
+    }
+   },
+   {
+    "npc": "nighteye",
+    "set": {
+     "status": "morto"
+    }
+   },
+   {
+    "npc": "gran_torino",
+    "set": {
+     "local_override": {
+      "local": "hospital_musutafu",
+      "ate": "2031-10-10T08:00"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "liga_ataca_transporte",
+  "inicio": "2031-09-27T04:00",
+  "titulo": "Liga ataca o transporte de Overhaul",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Comboio com chefe da yakuza é emboscado; polícia diz que o prisioneiro 'foi mutilado'.",
+  "descricao": "Shigaraki captura a escolta de Overhaul, destrói os braços dele e rouba as balas restantes.",
+  "requer": [
+   "overhaul_preso"
+  ],
+  "bloqueado_por": [
+   "liga_desmantelada"
+  ],
+  "define": [
+   "liga_tem_balas"
+  ],
+  "se_cancelado": "O comboio chega ao destino intacto e as balas restantes ficam sob custódia da polícia."
+ },
+ {
+  "id": "funeral_nighteye",
+  "inicio": "2031-09-30T11:00",
+  "titulo": "Funeral de Sir Nighteye",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Funeral de Sir Nighteye reúne heróis e amigos; All Might não fala à imprensa.",
+  "descricao": "Heróis e civis se despedem. All Might se cala.",
+  "requer": [
+   "eri_resgatada"
+  ]
+ },
+ {
+  "id": "reteste_licenca",
+  "inicio": "2031-10-04T08:00",
+  "titulo": "Reteste da Licença Provisória",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Reexame de licença: alunos reprovados, incluindo Bakugo e Todoroki, recebem a licença.",
+  "descricao": "Bakugo, Todoroki e outros reprovados refazem o exame e passam.",
+  "gm_nota": "Canon: logo depois do arco Shie.",
+  "requer": [
+   "licencas_emitidas"
+  ]
+ },
+ {
+  "id": "festival_cultural",
+  "inicio": "2031-10-25T09:00",
+  "titulo": "Festival Cultural da U.A.",
+  "local": "ua_campus",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "U.A. reabre as portas ao público no Festival Cultural; apresentação da 1-A emociona a criança resgatada.",
+  "descricao": "Midoriya impede Gentle Criminal discretamente. A 1-A toca para Eri.",
+  "gm_nota": "Canon: ~4 semanas após o raid. Se Eri não tiver sido resgatada, a apresentação perde o sentido emocional.",
+  "requer": [
+   "ano_letivo_ua",
+   "dormitorios_ua"
+  ]
+ },
+ {
+  "id": "billboard_endeavor",
+  "inicio": "2031-11-01T19:00",
+  "titulo": "Endeavor assume o nº1",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Hero Billboard Chart: Endeavor é o novo nº1. Hawks sobe para nº2. Público reage com frieza.",
+  "descricao": "Primeiro ranking sem All Might.",
+  "gm_nota": "Ranking oficial de outono: primeira edição sem All Might.",
+  "requer": [
+   "all_might_aposentado"
+  ]
+ },
+ {
+  "id": "pro_hero_high_end",
+  "inicio": "2031-11-22T22:00",
+  "titulo": "Endeavor enfrenta o High-End em Fukuoka",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Endeavor derrota monstro de alto nível em Fukuoka: 'Isto é um herói número 1.'",
+  "descricao": "Endeavor e Hawks enfrentam um Nomu de alto nível enviado por All For One. Endeavor o derrota diante das câmeras.",
+  "gm_nota": "Local tokyo_centro substitui Fukuoka (sem id próprio). Hawks está infiltrado na Liga; ver hawks_infiltrado.",
+  "requer": [
+   "all_might_aposentado"
+  ],
+  "define": [
+   "high_end_derrotado"
+  ],
+  "se_cancelado": "O High-End não ataca; Endeavor perde a chance de se redimir publicamente e o público segue desconfiando dele."
+ },
+ {
+  "id": "treino_conjunto",
+  "inicio": "2031-12-01T09:00",
+  "titulo": "Treino Conjunto: 1-A vs 1-B",
+  "local": "ua_campus",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "Os alunos da 1-A e 1-B disputam em exercícios de combate; Aizawa e Vlad King observam. Surgem rivalidades.",
+  "gm_nota": "Canon: logo após o arco do High-End (estimativa: 1 semana).",
+  "requer": [
+   "dormitorios_ua"
+  ]
+ },
+ {
+  "id": "mla_confronto",
+  "inicio": "2031-12-11T22:00",
+  "titulo": "Liga encontra o Exército de Libertação Meta",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Prédio é destruído em confronto de facções; polícia suspeita da Liga dos Vilões.",
+  "descricao": "Shigaraki e Re-Destro se enfrentam. A Liga absorve o Exército, ganhando milhares de seguidores.",
+  "gm_nota": "Canon: ~2 semanas após o High-End, antes das férias de inverno.",
+  "requer": [
+   "liga_publica"
+  ],
+  "bloqueado_por": [
+   "liga_desmantelada"
+  ],
+  "define": [
+   "liga_absorve_mla"
+  ],
+  "se_cancelado": "A Liga não consegue absorver o Exército; Re-Destro permanece à frente de uma facção rival e hostil."
+ },
+ {
+  "id": "billboard_inverno_2031",
+  "inicio": "2031-12-19T19:00",
+  "titulo": "Hero Billboard Chart de fim de ano",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "mundo_vivo",
+  "manchete": "Hero Billboard Chart: Endeavor mantém nº1; Hawks nº2; Best Jeanist retorna ao 3º posto.",
+  "descricao": "Nova edição do chart, com Endeavor firme no topo.",
+  "requer": [
+   "all_might_aposentado"
+  ]
+ },
+ {
+  "id": "endeavor_agency_estagio",
+  "inicio": "2032-01-12T08:00",
+  "titulo": "Estágio de inverno na agência de Endeavor",
+  "local": "tokyo_centro",
+  "visibilidade": "oculta",
+  "tipo": "mundo_vivo",
+  "descricao": "Midoriya, Bakugo e Todoroki estagiam na agência de Endeavor.",
+  "gm_nota": "Canon: estágio de inverno logo após o recesso (jogo: 7/jan).",
+  "requer": [
+   "all_might_aposentado"
+  ]
+ },
+ {
+  "id": "plw_declaracao",
+  "inicio": "2032-01-27T20:00",
+  "titulo": "Heróis declaram guerra à Frente de Libertação Paranormal",
+  "local": "tokyo_centro",
+  "visibilidade": "publica",
+  "tipo": "canon",
+  "manchete": "Heróis e polícia anunciam ofensiva contra a Frente de Libertação Paranormal.",
+  "descricao": "Com a Liga e o Exército fundidos, a Frente de Libertação Paranormal vira alvo de ofensiva total dos heróis.",
+  "gm_nota": "Data exata incerta: o canon coloca o início da guerra entre janeiro e fevereiro. Ajuste conforme o motor.",
+  "requer": [
+   "liga_absorve_mla"
+  ],
+  "define": [
+   "plw_declarada"
+  ],
+  "se_cancelado": "A Frente não existe como organização consolidada; a guerra é adiada e os confrontos continuam dispersos."
+ }
+]

@@ -1,0 +1,9 @@
+# progresso pessoal das partidas (cada jogador cria o seu com new-game)
+saves/
+# rascunhos de criação de personagem
+fichas/
+# configurações locais do Claude Code
+.claude/settings.local.json
+# Python
+__pycache__/
+*.pyc

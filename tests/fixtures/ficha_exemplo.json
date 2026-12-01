@@ -1,0 +1,24 @@
+{
+  "nome": "Ren Takeda",
+  "idade": 14,
+  "aparencia": "Magro, cabelo preto bagunçado, cicatriz na palma direita.",
+  "personalidade": "Quieto, observador, teimoso.",
+  "atributos": {"FOR": 1, "AGI": 2, "VIG": 2, "INT": 1, "INS": 1, "PRE": 0},
+  "pericias": ["luta", "acrobacia", "resgate"],
+  "quirk": {
+    "nome": "Impacto Retido",
+    "tipo": "emissor",
+    "descricao": "Armazena a energia cinética de golpes recebidos e libera num soco.",
+    "efeitos": [{"tipo": "dano", "rank": 3, "descricao": "soco de impacto"}, {"tipo": "defesa", "rank": 1}],
+    "drawbacks": [{"tipo": "sobrecarga", "rank": 2, "descricao": "ossos do braço trincam"}]
+  },
+  "background": {
+    "origem": {"id": "periferia", "detalhe": "Mora com a avó num prédio velho perto do distrito industrial."},
+    "laco": {"id": "irmao_doente", "detalhe": "Irmã Yuki, 9 anos, problema cardíaco."},
+    "ferida": "viu_morte",
+    "segredo": "quirk_nao_registrado",
+    "ambicao": "entrar_ua"
+  },
+  "codigo_honra": ["Nunca abandonar quem não pode se defender", "Não mentir para a família"],
+  "caminho": "aspirante"
+}

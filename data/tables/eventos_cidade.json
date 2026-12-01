@@ -1,0 +1,10 @@
+[
+  {"txt": "Incidente em {bairro}: {vilao} causa engavetamento; {heroi} chega em 6 minutos.", "peso": 4},
+  {"txt": "Prédio pega fogo em {bairro}; Backdraft controla as chamas, {n} feridos leves.", "peso": 2},
+  {"txt": "Assalto a banco em {bairro} termina com {n} reféns libertados por {heroi}.", "peso": 2},
+  {"txt": "Quirk descontrolado de criança destrói sala de aula em {bairro}; ninguém ferido.", "peso": 2},
+  {"txt": "Briga entre gangues com quirks no distrito industrial; {n} presos.", "peso": 2},
+  {"txt": "{heroi} e {heroi_top} disputam captura de {vilao}; vídeo viraliza.", "peso": 1},
+  {"txt": "Queda de energia em {bairro} após vilão com quirk elétrico atacar subestação.", "peso": 1},
+  {"txt": "Herói local é flagrado aceitando dinheiro de comerciantes por 'proteção extra'.", "peso": 1}
+]

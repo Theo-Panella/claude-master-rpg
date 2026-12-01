@@ -1,0 +1,21 @@
+{
+  "nota": "Exame prático = 5 fases de ~2 minutos (exam fase). Pontos de vilão vêm de rolagem; pontos de resgate são SECRETOS e atribuídos pelo mestre (exam resgate N) quando o jogador ajuda outros candidatos — ou ignora quem precisa. Fase 4: robô de 0 pontos.",
+  "guia_resgate": {
+    "ajudar_candidato_caido": "5 a 10",
+    "salvar_alguem_do_robo_zero": "20 a 60 (Midoriya recebeu 60)",
+    "dividir_alvo_ou_proteger_rival": "5 a 15",
+    "ignorar_alguem_em_perigo": "0 (e registre honra se violar o código)"
+  },
+  "escolas": {
+    "ua": {"nome": "U.A. — Curso Heroico", "curso": "Curso Heroico (Classes 1-A / 1-B)", "vagas": 36, "corte_base": 38, "cd_escrito": 15,
+           "flag_inscricao": "inscrito_ua", "flag_aprovado": "aprovado_ua_heroico", "flag_alternativa": "oferta_ua_geral", "flag_reprovado": "reprovado_ua",
+           "alternativa": "vaga no Curso Geral da U.A. (transferência possível via Festival Esportivo, como Shinso tenta)",
+           "descricao": "Prova escrita pela manhã; à tarde, batalha em Ground Beta contra robôs de 1, 2 e 3 pontos. Present Mic narra. Ninguém explica os pontos de resgate."},
+    "shiketsu": {"nome": "Colégio Shiketsu", "curso": "Curso Heroico do Shiketsu", "vagas": 40, "corte_base": 34, "cd_escrito": 15,
+                 "flag_inscricao": "inscrito_shiketsu", "flag_aprovado": "aprovado_shiketsu", "flag_alternativa": null, "flag_reprovado": "reprovado_shiketsu",
+                 "alternativa": "", "descricao": "Exame com ênfase em disciplina e trabalho em equipe."},
+    "ketsubutsu": {"nome": "Ketsubutsu Academy", "curso": "Curso Heroico do Ketsubutsu", "vagas": 40, "corte_base": 28, "cd_escrito": 13,
+                   "flag_inscricao": "inscrito_ketsubutsu", "flag_aprovado": "aprovado_ketsubutsu", "flag_alternativa": null, "flag_reprovado": "reprovado_ketsubutsu",
+                   "alternativa": "", "descricao": "Escola menor, exame mais acessível, menos holofotes."}
+  }
+}

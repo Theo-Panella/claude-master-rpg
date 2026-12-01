@@ -1,0 +1,580 @@
+{
+  "origem": [
+    {
+      "id": "periferia",
+      "nome": "Periferia de Musutafu",
+      "descricao": "Apartamento pequeno no sul, perto do distrito industrial. Você conhece a rua melhor que os heróis.",
+      "efeitos": {
+        "pericias": [
+          "sobrevivencia",
+          "furtividade"
+        ],
+        "ienes": 3000,
+        "renda_mensal": 8000,
+        "custos_mensais": 3000,
+        "reputacao": {
+          "gangue_local": 5,
+          "policia": -5
+        },
+        "estresse_diario": 0.5
+      },
+      "npcs_sugeridos": [
+        "responsável legal",
+        "vizinho que sabe demais"
+      ]
+    },
+    {
+      "id": "classe_media",
+      "nome": "Classe média comum",
+      "descricao": "Pais assalariados, apartamento financiado, expectativa de que você 'seja alguém'.",
+      "efeitos": {
+        "pericias": [
+          "investigacao"
+        ],
+        "ienes": 10000,
+        "renda_mensal": 15000,
+        "custos_mensais": 2000,
+        "notas": 5
+      },
+      "npcs_sugeridos": [
+        "pai/mãe que trabalha demais"
+      ]
+    },
+    {
+      "id": "familia_herois",
+      "nome": "Família de heróis",
+      "descricao": "Um dos pais é (ou foi) herói profissional de baixo ranking. O nome pesa e abre algumas portas — e fecha outras.",
+      "efeitos": {
+        "pericias": [
+          "lei_heroica",
+          "atletismo"
+        ],
+        "ienes": 15000,
+        "renda_mensal": 20000,
+        "custos_mensais": 2000,
+        "relevancia": 10,
+        "reputacao": {
+          "herois": 10
+        }
+      },
+      "npcs_sugeridos": [
+        "pai/mãe herói (nome de herói, quirk, ranking)"
+      ],
+      "misterio": "Algo no último caso do pai/mãe herói não foi relatado à Comissão."
+    },
+    {
+      "id": "rica",
+      "nome": "Família rica",
+      "descricao": "Dinheiro resolve quase tudo. Quase. Expectativas sufocantes e amigos interesseiros.",
+      "efeitos": {
+        "pericias": [
+          "persuasao",
+          "tecnologia"
+        ],
+        "ienes": 80000,
+        "renda_mensal": 50000,
+        "custos_mensais": 0,
+        "estresse": 10,
+        "reputacao": {
+          "midia": 5
+        },
+        "estresse_diario": 0.5
+      },
+      "npcs_sugeridos": [
+        "pai/mãe empresário(a)",
+        "mordomo/motorista"
+      ]
+    },
+    {
+      "id": "orfanato",
+      "nome": "Orfanato / lar de acolhimento",
+      "descricao": "Lar público lotado. Você aprendeu a não depender de ninguém. Aos 15 anos, a vaga acaba.",
+      "efeitos": {
+        "pericias": [
+          "sobrevivencia",
+          "enganacao"
+        ],
+        "ienes": 500,
+        "renda_mensal": 2000,
+        "custos_mensais": 0,
+        "estresse": 10,
+        "talento": "sobrevivente",
+        "relogios": [
+          {
+            "id": "vaga_orfanato",
+            "nome": "Sua vaga no lar acaba aos 15",
+            "segmentos": 8,
+            "avanca": "semana",
+            "ao_completar": "O lar precisa da vaga: arrume moradia, um tutor ou uma escola com dormitório.",
+            "visivel": true
+          }
+        ],
+        "estresse_diario": 1
+      },
+      "npcs_sugeridos": [
+        "diretora do lar",
+        "criança mais nova que te segue"
+      ]
+    },
+    {
+      "id": "imigrante",
+      "nome": "Família estrangeira",
+      "descricao": "Seus pais vieram de fora. Sotaque, olhares, documentos sempre 'pendentes'.",
+      "efeitos": {
+        "pericias": [
+          "performance",
+          "percepcao"
+        ],
+        "ienes": 5000,
+        "renda_mensal": 9000,
+        "custos_mensais": 3000,
+        "estresse": 5,
+        "estresse_diario": 0.5
+      },
+      "npcs_sugeridos": [
+        "avó que só fala a língua natal"
+      ],
+      "relogios_txt": "Burocracia de visto pode virar relógio se o mestre quiser."
+    }
+  ],
+  "laco": [
+    {
+      "id": "irmao_doente",
+      "nome": "Irmão(ã) mais novo(a) doente",
+      "descricao": "Tratamento caro. Cada mês sem dinheiro é um mês a menos de remédio.",
+      "efeitos": {
+        "custos_mensais": 6000,
+        "estresse": 10,
+        "relogios": [
+          {
+            "id": "saude_irmao",
+            "nome": "Saúde do(a) irmão(ã)",
+            "segmentos": 8,
+            "avanca": "semana",
+            "ao_completar": "Crise grave: internação, conta de 300.000 ienes. Alguém oferece dinheiro fácil.",
+            "visivel": true
+          }
+        ],
+        "estresse_diario": 2
+      },
+      "npcs_sugeridos": [
+        "irmão(ã) doente (nome, idade, doença)"
+      ]
+    },
+    {
+      "id": "mae_solo",
+      "nome": "Mãe solo trabalhando dobrado",
+      "descricao": "Ela trabalha 14 horas por dia e acha que você está seguro em casa.",
+      "efeitos": {
+        "estresse": 5,
+        "relogios": [
+          {
+            "id": "mae_exausta",
+            "nome": "Sua mãe está no limite",
+            "segmentos": 10,
+            "avanca": "semana",
+            "ao_completar": "Ela desmaia no trabalho. Hospital, conta e a casa sem renda por um mês.",
+            "visivel": false
+          }
+        ],
+        "estresse_diario": 1
+      },
+      "npcs_sugeridos": [
+        "mãe (nome, trabalho, quirk)"
+      ]
+    },
+    {
+      "id": "amigo_sem_quirk",
+      "nome": "Melhor amigo sem quirk",
+      "descricao": "Seu amigo de infância nunca manifestou quirk. Ele sorri, mas está se afastando — e alguém do submundo reparou.",
+      "efeitos": {
+        "relogios": [
+          {
+            "id": "amigo_isolado",
+            "nome": "Seu amigo se isola",
+            "segmentos": 6,
+            "avanca": "semana",
+            "ao_completar": "Ele aceita uma oferta de 'amplificação' (Trigger) de Kuroiwa.",
+            "visivel": false
+          }
+        ],
+        "estresse_diario": 0.5
+      },
+      "npcs_sugeridos": [
+        "melhor amigo sem quirk"
+      ]
+    },
+    {
+      "id": "avo_ex_heroi",
+      "nome": "Avô ex-herói",
+      "descricao": "Aposentado, ranzinza, joelho destruído. Sabe técnicas antigas, mas acha que heróis de hoje são celebridades.",
+      "efeitos": {
+        "pericias": [
+          "luta"
+        ],
+        "reputacao": {
+          "herois": 3
+        }
+      },
+      "npcs_sugeridos": [
+        "avô ex-herói (nome de herói antigo, quirk)"
+      ],
+      "misterio": "O avô lutou contra um homem de máscara 'que tirava quirks' décadas atrás e ninguém acreditou."
+    },
+    {
+      "id": "rival_de_infancia",
+      "nome": "Rival de infância",
+      "descricao": "Alguém que sempre foi melhor que você. Vai prestar o mesmo exame.",
+      "efeitos": {
+        "pericias": [
+          "atletismo"
+        ]
+      },
+      "npcs_sugeridos": [
+        "(sugestão: usar Mio Kagawa ou Shun Hayakawa como rival — rel state rival)"
+      ]
+    },
+    {
+      "id": "divida_familia",
+      "nome": "Família endividada",
+      "descricao": "Seu pai pegou dinheiro com a gente errada.",
+      "efeitos": {
+        "custos_mensais": 5000,
+        "estresse": 10,
+        "flags": [
+          "divida_familia_yakuza"
+        ],
+        "relogios": [
+          {
+            "id": "cobranca",
+            "nome": "Os cobradores perdem a paciência",
+            "segmentos": 6,
+            "avanca": "semana",
+            "ao_completar": "Homens de terno aparecem na sua casa. Eles têm quirks. Exigem 200.000 ienes ou 'um favor'.",
+            "visivel": true
+          }
+        ],
+        "estresse_diario": 2
+      },
+      "npcs_sugeridos": [
+        "pai endividado",
+        "cobrador educado demais"
+      ]
+    }
+  ],
+  "ferida": [
+    {
+      "id": "viu_morte",
+      "nome": "Viu alguém morrer num ataque de vilão",
+      "descricao": "Você estava lá. O herói chegou 30 segundos tarde.",
+      "efeitos": {
+        "estresse": 10,
+        "pericias": [
+          "percepcao"
+        ],
+        "estresse_diario": 1
+      },
+      "misterio": "O vilão daquele dia nunca foi identificado; testemunhas lembram de uma névoa negra."
+    },
+    {
+      "id": "acidente_quirk",
+      "nome": "Seu quirk machucou alguém",
+      "descricao": "Na manifestação, aos 4 anos, alguém se feriu. Você ainda tem medo do próprio poder.",
+      "efeitos": {
+        "estresse": 10,
+        "honra": 5,
+        "estresse_diario": 1
+      }
+    },
+    {
+      "id": "quirk_vilanesco",
+      "nome": "Quirk 'vilanesco'",
+      "descricao": "Seu quirk assusta. Professores, colegas e vizinhos esperam o pior de você.",
+      "efeitos": {
+        "estresse": 10,
+        "pericias": [
+          "intimidacao"
+        ],
+        "reputacao": {
+          "civis": -5
+        },
+        "estresse_diario": 1
+      }
+    },
+    {
+      "id": "abandonado",
+      "nome": "Abandonado por um pai herói",
+      "descricao": "Seu pai é um herói conhecido. Ele tem outra família. Você nunca foi reconhecido.",
+      "efeitos": {
+        "estresse": 10,
+        "relevancia": 0,
+        "estresse_diario": 1
+      },
+      "npcs_sugeridos": [
+        "pai herói ausente (nome de herói, ranking ~50º)"
+      ],
+      "misterio": "Seu pai sabe que você existe e paga pensão em segredo através da Comissão."
+    },
+    {
+      "id": "bullying",
+      "nome": "Anos de bullying",
+      "descricao": "Você foi o alvo. Aprendeu a observar e a se encolher.",
+      "efeitos": {
+        "pericias": [
+          "percepcao"
+        ],
+        "estresse": 10,
+        "estresse_diario": 1
+      }
+    },
+    {
+      "id": "sequestro",
+      "nome": "Sequestrado quando criança",
+      "descricao": "Foram 3 dias. Você foi resgatado por um herói que nunca disse o nome.",
+      "efeitos": {
+        "estresse": 10,
+        "pericias": [
+          "sobrevivencia"
+        ],
+        "estresse_diario": 1
+      },
+      "misterio": "O herói que te salvou era Toshinori Yagi — e os sequestradores procuravam alguém com o seu tipo de quirk."
+    }
+  ],
+  "segredo": [
+    {
+      "id": "quirk_nao_registrado",
+      "nome": "Quirk não registrado / diferente do registro",
+      "descricao": "Seu registro diz uma coisa; seu quirk faz outra (ou mais). Se descobrirem, investigação.",
+      "efeitos": {
+        "quirk_nao_registrado": true,
+        "flags": [
+          "quirk_irregular"
+        ]
+      }
+    },
+    {
+      "id": "cometeu_crime",
+      "nome": "Você cometeu um crime",
+      "descricao": "Furto, briga que deu errado, entrega para a gangue. Alguém sabe.",
+      "efeitos": {
+        "reputacao": {
+          "gangue_local": 10
+        },
+        "relogios": [
+          {
+            "id": "testemunha",
+            "nome": "Alguém sabe o que você fez",
+            "segmentos": 8,
+            "avanca": "semana",
+            "ao_completar": "A testemunha cobra: dinheiro, um serviço, ou a polícia.",
+            "visivel": false
+          }
+        ],
+        "estresse_diario": 1
+      }
+    },
+    {
+      "id": "pai_vilao",
+      "nome": "Seu pai está em Tartarus",
+      "descricao": "Um vilão condenado. Você usa o sobrenome da mãe.",
+      "efeitos": {
+        "flags": [
+          "filho_de_vilao"
+        ],
+        "estresse_diario": 1
+      },
+      "misterio": "A Liga dos Vilões tem interesse no quirk do seu pai — e sabe que você herdou parte dele."
+    },
+    {
+      "id": "viu_algo",
+      "nome": "Você viu algo que não devia",
+      "descricao": "Numa noite em Kamino, você viu um homem de névoa negra abrir um portal. Ele te viu também.",
+      "efeitos": {
+        "flags": [
+          "viu_kurogiri"
+        ],
+        "relogios": [
+          {
+            "id": "liga_lembra",
+            "nome": "A Liga lembra do seu rosto",
+            "segmentos": 12,
+            "avanca": "semana",
+            "ao_completar": "Kurogiri aparece para uma 'conversa': recrutamento ou silêncio.",
+            "visivel": false
+          }
+        ],
+        "estresse_diario": 1
+      }
+    },
+    {
+      "id": "fingindo_quirk",
+      "nome": "Finge ter um quirk melhor",
+      "descricao": "Você mente sobre o que seu quirk faz para não ser zoado.",
+      "efeitos": {
+        "pericias": [
+          "enganacao"
+        ]
+      }
+    },
+    {
+      "id": "trabalho_ilegal",
+      "nome": "Trabalha para a gangue",
+      "descricao": "Faz entregas para Kuroiwa por dinheiro. Ainda acha que pode parar quando quiser.",
+      "efeitos": {
+        "ienes": 8000,
+        "renda_mensal": 10000,
+        "reputacao": {
+          "gangue_local": 15,
+          "policia": -5
+        },
+        "flags": [
+          "entregador_kuroiwa"
+        ],
+        "relogios": [
+          {
+            "id": "fundo_do_poco",
+            "nome": "Kuroiwa quer mais de você",
+            "segmentos": 6,
+            "avanca": "semana",
+            "ao_completar": "Kuroiwa exige que você use seu quirk num 'serviço' de verdade. Recusar tem preço.",
+            "visivel": true
+          }
+        ],
+        "estresse_diario": 1
+      }
+    }
+  ],
+  "ambicao": [
+    {
+      "id": "entrar_ua",
+      "nome": "Entrar na U.A.",
+      "descricao": "A meta óbvia. Só 36 vagas.",
+      "efeitos": {
+        "missoes": [
+          {
+            "id": "meta_ua",
+            "titulo": "Ser aprovado no curso heroico da U.A.",
+            "tipo": "principal",
+            "prazo": "2031-03-05T12:00",
+            "objetivos": [
+              "Descobrir como e quando se inscrever",
+              "Preparar corpo e quirk",
+              "Passar na prova escrita",
+              "Passar no exame prático"
+            ],
+            "xp": 300,
+            "falha": "O sonho adiado. Outras rotas restam."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ser_numero_1",
+      "nome": "Ser o herói nº 1",
+      "descricao": "Superar All Might. Absurdo, e você sabe.",
+      "efeitos": {
+        "estresse": 5,
+        "missoes": [
+          {
+            "id": "meta_top",
+            "titulo": "Chegar ao topo do ranking (longo prazo)",
+            "tipo": "principal",
+            "objetivos": [
+              "Entrar numa escola de heróis",
+              "Obter a licença",
+              "Entrar no Top 100"
+            ],
+            "xp": 1000
+          }
+        ],
+        "estresse_diario": 0.5
+      }
+    },
+    {
+      "id": "vinganca",
+      "nome": "Vingança",
+      "descricao": "Alguém tirou algo de você. Você quer encontrá-lo.",
+      "efeitos": {
+        "honra": -5,
+        "missoes": [
+          {
+            "id": "meta_vinganca",
+            "titulo": "Encontrar o responsável",
+            "tipo": "pessoal",
+            "objetivos": [
+              "Descobrir quem foi",
+              "Encontrá-lo",
+              "Decidir o que fazer"
+            ],
+            "xp": 400
+          }
+        ],
+        "estresse_diario": 1
+      }
+    },
+    {
+      "id": "proteger_familia",
+      "nome": "Proteger a família",
+      "descricao": "Heróis são pagos. Você só quer que os seus fiquem bem.",
+      "efeitos": {
+        "honra": 5,
+        "missoes": [
+          {
+            "id": "meta_familia",
+            "titulo": "Manter a família segura e alimentada",
+            "tipo": "pessoal",
+            "objetivos": [
+              "Resolver o problema mais urgente da família"
+            ],
+            "xp": 300
+          }
+        ]
+      }
+    },
+    {
+      "id": "fama_dinheiro",
+      "nome": "Fama e dinheiro",
+      "descricao": "Patrocínios, mercadorias, sair do bairro.",
+      "efeitos": {
+        "pericias": [
+          "performance"
+        ],
+        "missoes": [
+          {
+            "id": "meta_fama",
+            "titulo": "Ficar famoso",
+            "tipo": "pessoal",
+            "objetivos": [
+              "Aparecer na mídia pela primeira vez",
+              "Conseguir um patrocinador"
+            ],
+            "xp": 300
+          }
+        ]
+      }
+    },
+    {
+      "id": "mudar_sistema",
+      "nome": "Mudar o sistema",
+      "descricao": "Heróis viraram celebridades. Alguém precisa mudar isso — de dentro ou de fora.",
+      "efeitos": {
+        "pericias": [
+          "lei_heroica"
+        ],
+        "missoes": [
+          {
+            "id": "meta_sistema",
+            "titulo": "Provar que o sistema de heróis está errado",
+            "tipo": "pessoal",
+            "objetivos": [
+              "Encontrar provas de algo podre no sistema"
+            ],
+            "xp": 400
+          }
+        ]
+      },
+      "misterio": "Stain pensa igual a você. Ele vai reconhecer isso se vocês se encontrarem."
+    }
+  ]
+}

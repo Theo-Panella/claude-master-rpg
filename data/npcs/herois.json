@@ -1,0 +1,982 @@
+[
+ {
+  "id": "all_might",
+  "nome": "Toshinori Yagi",
+  "alias": "All Might",
+  "grupo": "Pro (Símbolo da Paz)",
+  "idade": 48,
+  "tier": "calamidade",
+  "nivel": 20,
+  "xp": 19000,
+  "pv_max_base": 450,
+  "atributos": {
+   "FOR": 6,
+   "AGI": 5,
+   "VIG": 5,
+   "INT": 3,
+   "INS": 5,
+   "PRE": 6
+  },
+  "pericias": {
+   "luta": 6,
+   "resgate": 6,
+   "atletismo": 6,
+   "performance": 6,
+   "lei_heroica": 4,
+   "percepcao": 4
+  },
+  "quirk": {
+   "nome": "One For All",
+   "tipo": "emissor",
+   "descricao": "Poder acumulado por gerações. Desde o ferimento de AFO, só mantém a forma musculosa ~3h por dia.",
+   "maestria": 10,
+   "efeitos": [
+    {
+     "tipo": "fortalecimento",
+     "rank": 10
+    },
+    {
+     "tipo": "mobilidade",
+     "rank": 7
+    },
+    {
+     "tipo": "defesa",
+     "rank": 4
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "limite_uso",
+     "rank": 3,
+     "descricao": "Forma heroica limitada a poucas horas por dia; depois vira um homem esquelético"
+    },
+    {
+     "tipo": "condicao",
+     "rank": 1,
+     "condicao": "ferido",
+     "descricao": "Tosse sangue; ferida no flanco"
+    }
+   ]
+  },
+  "tecnicas": [
+   {
+    "nome": "Detroit Smash",
+    "efeito": "fortalecimento",
+    "bonus": 2,
+    "descricao": "Soco que muda o clima."
+   },
+   {
+    "nome": "Texas Smash",
+    "efeito": "fortalecimento",
+    "bonus": 1,
+    "descricao": "Soco de pressão de ar à distância."
+   },
+   {
+    "nome": "United States of Smash",
+    "efeito": "fortalecimento",
+    "bonus": 4,
+    "area": true,
+    "descricao": "O golpe final."
+   }
+  ],
+  "personalidade": {
+   "tracos": [
+    "sorriso inabalável em público",
+    "inseguro e cansado em privado",
+    "humor de pai",
+    "carrega o peso do mundo"
+   ],
+   "fala": "Em público: 'ESTÁ TUDO BEM! POR QUÊ? PORQUE EU ESTOU AQUI!' Em privado: voz baixa, tossindo."
+  },
+  "objetivos": "Encontrar um sucessor para o One For All antes que o tempo acabe. Esconder a fraqueza do mundo.",
+  "segredos": "Ferido por All For One há 5 anos: metade do estômago e um pulmão perdidos. Poucos sabem (Gran Torino, Nezu, Tsukauchi, Recovery Girl, Nighteye).",
+  "afinidade_inicial": 10,
+  "rotina": [
+   {
+    "de": "2030-04-17T00:00",
+    "ate": "2031-02-25T23:59",
+    "dias": "todos",
+    "blocos": {
+     "tarde": "praia_dagobah"
+    },
+    "requer": [
+     "deku_treina_dagobah"
+    ]
+   },
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "aizawa",
+  "nome": "Shota Aizawa",
+  "alias": "Eraser Head",
+  "grupo": "U.A. (professor)",
+  "idade": 30,
+  "tier": "pro",
+  "nivel": 13,
+  "xp": 7800,
+  "atributos": {
+   "FOR": 3,
+   "AGI": 4,
+   "VIG": 3,
+   "INT": 4,
+   "INS": 5,
+   "PRE": 2
+  },
+  "pericias": {
+   "luta": 6,
+   "furtividade": 4,
+   "acrobacia": 4,
+   "investigacao": 4,
+   "lei_heroica": 4,
+   "percepcao": 4
+  },
+  "quirk": {
+   "nome": "Apagar",
+   "tipo": "emissor",
+   "descricao": "Anula o quirk de quem ele olha (não funciona em mutantes). Usa faixa de captura de liga metálica.",
+   "maestria": 8,
+   "efeitos": [
+    {
+     "tipo": "controle",
+     "rank": 6,
+     "descricao": "condição 'anulado' / 'contido' com a faixa"
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "condicao",
+     "rank": 2,
+     "condicao": "cego",
+     "descricao": "Olhos secos: piscar cancela o efeito"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "preguiçoso aparente",
+    "racional e implacável",
+    "odeia mídia",
+    "protege alunos com a vida"
+   ],
+   "fala": "Monótono. 'Irracional.'"
+  },
+  "objetivos": "Não desperdiçar o tempo de ninguém com alunos sem potencial — e salvar os que têm.",
+  "segredos": "Ainda carrega a morte do amigo Oboro Shirakumo.",
+  "rotina": [
+   {
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   },
+   {
+    "dias": "todos",
+    "blocos": {
+     "noite": "centro_musutafu"
+    }
+   }
+  ]
+ },
+ {
+  "id": "present_mic",
+  "nome": "Hizashi Yamada",
+  "alias": "Present Mic",
+  "grupo": "U.A. (professor)",
+  "idade": 30,
+  "tier": "pro",
+  "nivel": 12,
+  "xp": 6600,
+  "atributos": {
+   "FOR": 2,
+   "AGI": 2,
+   "VIG": 3,
+   "INT": 3,
+   "INS": 2,
+   "PRE": 5
+  },
+  "pericias": {
+   "performance": 6,
+   "persuasao": 4,
+   "lei_heroica": 2
+  },
+  "quirk": {
+   "nome": "Voz",
+   "tipo": "mutante",
+   "descricao": "Voz amplificada a níveis destrutivos.",
+   "maestria": 7,
+   "efeitos": [
+    {
+     "tipo": "dano",
+     "rank": 5
+    },
+    {
+     "tipo": "controle",
+     "rank": 3,
+     "descricao": "atordoar"
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "estamina",
+     "rank": 1
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "EXPLOSIVAMENTE animado",
+    "radialista",
+    "leal a Aizawa"
+   ],
+   "fala": "'EVERYBODY SAY HEY!!' — mistura inglês."
+  },
+  "rotina": [
+   {
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "midnight",
+  "nome": "Nemuri Kayama",
+  "alias": "Midnight",
+  "grupo": "U.A. (professora)",
+  "idade": 31,
+  "tier": "pro",
+  "nivel": 12,
+  "xp": 6600,
+  "atributos": {
+   "FOR": 2,
+   "AGI": 3,
+   "VIG": 2,
+   "INT": 3,
+   "INS": 3,
+   "PRE": 4
+  },
+  "pericias": {
+   "luta": 4,
+   "persuasao": 4,
+   "performance": 4
+  },
+  "quirk": {
+   "nome": "Sonâmbula",
+   "tipo": "emissor",
+   "descricao": "Aroma da pele que faz adormecer.",
+   "maestria": 7,
+   "efeitos": [
+    {
+     "tipo": "controle",
+     "rank": 6,
+     "descricao": "condição 'adormecido'"
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "gatilho",
+     "rank": 1,
+     "descricao": "Vento e máscaras anulam"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "provocadora teatral",
+    "ama juventude e ousadia",
+    "julga o Festival Esportivo"
+   ]
+  },
+  "rotina": [
+   {
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "nezu",
+  "nome": "Nezu",
+  "alias": "Diretor da U.A.",
+  "grupo": "U.A. (diretor)",
+  "idade": 0,
+  "tier": "pro",
+  "nivel": 14,
+  "xp": 9100,
+  "atributos": {
+   "FOR": -1,
+   "AGI": 2,
+   "VIG": 0,
+   "INT": 6,
+   "INS": 5,
+   "PRE": 4
+  },
+  "pericias": {
+   "investigacao": 6,
+   "lei_heroica": 6,
+   "persuasao": 4,
+   "tecnologia": 4
+  },
+  "quirk": {
+   "nome": "Alta Especificação",
+   "tipo": "mutante",
+   "descricao": "Inteligência acima da humana. Um animal (rato? urso? cão?) que ninguém classifica.",
+   "maestria": 9,
+   "efeitos": [
+    {
+     "tipo": "utilidade",
+     "rank": 7
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "fisico",
+     "rank": 2,
+     "descricao": "Trauma de experimentos humanos"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "cortês e enigmático",
+    "ama chá e xadrez",
+    "frieza estratégica"
+   ]
+  },
+  "rotina": [
+   {
+    "dias": "uteis",
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "recovery_girl",
+  "nome": "Chiyo Shuzenji",
+  "alias": "Recovery Girl",
+  "grupo": "U.A. (enfermaria)",
+  "idade": 80,
+  "tier": "pro",
+  "nivel": 11,
+  "xp": 5500,
+  "atributos": {
+   "FOR": -1,
+   "AGI": -1,
+   "VIG": 1,
+   "INT": 4,
+   "INS": 3,
+   "PRE": 3
+  },
+  "pericias": {
+   "medicina": 6,
+   "persuasao": 2
+  },
+  "quirk": {
+   "nome": "Recuperação",
+   "tipo": "emissor",
+   "descricao": "Um beijo acelera a cura natural.",
+   "maestria": 9,
+   "efeitos": [
+    {
+     "tipo": "cura",
+     "rank": 7
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "estamina",
+     "rank": 2,
+     "descricao": "Usa a estamina do PACIENTE; curas demais podem matar"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "avó severa",
+    "dá doces",
+    "brava com quem se machuca à toa"
+   ]
+  },
+  "rotina": [
+   {
+    "dias": "uteis",
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "endeavor",
+  "nome": "Enji Todoroki",
+  "alias": "Endeavor",
+  "grupo": "Pro (nº2)",
+  "idade": 45,
+  "tier": "elite",
+  "nivel": 18,
+  "xp": 15300,
+  "pv_max_base": 260,
+  "atributos": {
+   "FOR": 5,
+   "AGI": 3,
+   "VIG": 5,
+   "INT": 3,
+   "INS": 4,
+   "PRE": 3
+  },
+  "pericias": {
+   "luta": 6,
+   "intimidacao": 6,
+   "investigacao": 4,
+   "lei_heroica": 4
+  },
+  "quirk": {
+   "nome": "Hellflame",
+   "tipo": "emissor",
+   "descricao": "Chamas extremamente quentes.",
+   "maestria": 9,
+   "efeitos": [
+    {
+     "tipo": "dano",
+     "rank": 8
+    },
+    {
+     "tipo": "mobilidade",
+     "rank": 3
+    },
+    {
+     "tipo": "defesa",
+     "rank": 2
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "condicao",
+     "rank": 2,
+     "condicao": "superaquecido",
+     "descricao": "Calor acumula no próprio corpo"
+    }
+   ]
+  },
+  "tecnicas": [
+   {
+    "nome": "Prominence Burn",
+    "efeito": "dano",
+    "bonus": 3,
+    "area": true,
+    "descricao": "Explosão de chamas máxima."
+   }
+  ],
+  "personalidade": {
+   "tracos": [
+    "obsessivo pelo nº1",
+    "abusivo com a família",
+    "competentíssimo",
+    "desprezo por fraqueza"
+   ]
+  },
+  "objetivos": "Superar All Might através do filho Shoto.",
+  "segredos": "O que fez com a família. Dabi é seu filho Toya.",
+  "rotina": [
+   {
+    "dias": "todos",
+    "blocos": {
+     "manha": "tokyo_centro",
+     "tarde": "tokyo_centro"
+    }
+   }
+  ]
+ },
+ {
+  "id": "hawks",
+  "nome": "Keigo Takami",
+  "alias": "Hawks",
+  "grupo": "Pro (top 3)",
+  "idade": 21,
+  "tier": "elite",
+  "nivel": 17,
+  "xp": 13600,
+  "atributos": {
+   "FOR": 2,
+   "AGI": 6,
+   "VIG": 3,
+   "INT": 4,
+   "INS": 6,
+   "PRE": 4
+  },
+  "pericias": {
+   "acrobacia": 6,
+   "percepcao": 6,
+   "enganacao": 6,
+   "luta": 4,
+   "performance": 4
+  },
+  "quirk": {
+   "nome": "Asas Ferozes",
+   "tipo": "mutante",
+   "descricao": "Penas controláveis individualmente que sentem vibrações.",
+   "maestria": 9,
+   "efeitos": [
+    {
+     "tipo": "mobilidade",
+     "rank": 7
+    },
+    {
+     "tipo": "sensorial",
+     "rank": 5
+    },
+    {
+     "tipo": "dano",
+     "rank": 4
+    },
+    {
+     "tipo": "controle",
+     "rank": 3
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "fisico",
+     "rank": 1,
+     "descricao": "Penas queimam fácil"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "descontraído e rápido",
+    "esconde tudo atrás de um sorriso",
+    "trabalha para a Comissão"
+   ]
+  },
+  "segredos": "Criado pela Comissão desde criança; agente infiltrado em potencial.",
+  "rotina": []
+ },
+ {
+  "id": "best_jeanist",
+  "nome": "Tsunagu Hakamata",
+  "alias": "Best Jeanist",
+  "grupo": "Pro (top 5)",
+  "idade": 33,
+  "tier": "elite",
+  "nivel": 16,
+  "xp": 12000,
+  "atributos": {
+   "FOR": 2,
+   "AGI": 4,
+   "VIG": 3,
+   "INT": 4,
+   "INS": 4,
+   "PRE": 4
+  },
+  "pericias": {
+   "luta": 4,
+   "persuasao": 4,
+   "lei_heroica": 4,
+   "performance": 4
+  },
+  "quirk": {
+   "nome": "Fibra Mestra",
+   "tipo": "emissor",
+   "descricao": "Controla fibras (tecidos, roupas).",
+   "maestria": 8,
+   "efeitos": [
+    {
+     "tipo": "controle",
+     "rank": 7
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "gatilho",
+     "rank": 1,
+     "descricao": "Precisa de fibras próximas"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "obcecado por disciplina e jeans",
+    "quer 'consertar' delinquentes"
+   ]
+  },
+  "rotina": [
+   {
+    "dias": "todos",
+    "blocos": {
+     "tarde": "tokyo_centro"
+    }
+   }
+  ]
+ },
+ {
+  "id": "mt_lady",
+  "nome": "Yu Takeyama",
+  "alias": "Mt. Lady",
+  "grupo": "Pro (estreante)",
+  "idade": 22,
+  "tier": "pro",
+  "nivel": 9,
+  "xp": 3600,
+  "atributos": {
+   "FOR": 4,
+   "AGI": 1,
+   "VIG": 3,
+   "INT": 1,
+   "INS": 2,
+   "PRE": 4
+  },
+  "pericias": {
+   "performance": 6,
+   "luta": 2
+  },
+  "quirk": {
+   "nome": "Gigantificação",
+   "tipo": "transformacao",
+   "descricao": "Vira gigante (~20 m). Só dois tamanhos.",
+   "maestria": 4,
+   "efeitos": [
+    {
+     "tipo": "fortalecimento",
+     "rank": 5
+    },
+    {
+     "tipo": "defesa",
+     "rank": 2
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "fisico",
+     "rank": 2,
+     "descricao": "Dano colateral enorme; não cabe em lugares"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "vaidosa",
+    "rouba capturas para as câmeras",
+    "corajosa quando importa"
+   ]
+  },
+  "rotina": [
+   {
+    "de": "2030-04-15T00:00",
+    "dias": "todos",
+    "blocos": {
+     "manha": "centro_musutafu",
+     "tarde": "estacao_musutafu"
+    }
+   }
+  ]
+ },
+ {
+  "id": "kamui_woods",
+  "nome": "Shinji Nishiya",
+  "alias": "Kamui Woods",
+  "grupo": "Pro",
+  "idade": 26,
+  "tier": "pro",
+  "nivel": 11,
+  "xp": 5500,
+  "atributos": {
+   "FOR": 3,
+   "AGI": 3,
+   "VIG": 3,
+   "INT": 2,
+   "INS": 3,
+   "PRE": 3
+  },
+  "pericias": {
+   "luta": 4,
+   "resgate": 4,
+   "acrobacia": 2
+  },
+  "quirk": {
+   "nome": "Árvore",
+   "tipo": "mutante",
+   "descricao": "Corpo de madeira que se estende.",
+   "maestria": 6,
+   "efeitos": [
+    {
+     "tipo": "controle",
+     "rank": 5,
+     "descricao": "Prisão de Correntes Laqueadas"
+    },
+    {
+     "tipo": "defesa",
+     "rank": 2
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "fisico",
+     "rank": 1,
+     "descricao": "Vulnerável a fogo"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "sério",
+    "honesto",
+    "frustrado com Mt. Lady"
+   ]
+  },
+  "rotina": [
+   {
+    "dias": "todos",
+    "blocos": {
+     "manha": "centro_musutafu",
+     "tarde": "rua_comercial"
+    }
+   }
+  ]
+ },
+ {
+  "id": "death_arms",
+  "nome": "Death Arms",
+  "alias": "Death Arms",
+  "grupo": "Pro",
+  "idade": 35,
+  "tier": "pro",
+  "nivel": 10,
+  "xp": 4500,
+  "atributos": {
+   "FOR": 5,
+   "AGI": 1,
+   "VIG": 4,
+   "INT": 1,
+   "INS": 2,
+   "PRE": 2
+  },
+  "pericias": {
+   "luta": 6,
+   "intimidacao": 2
+  },
+  "quirk": {
+   "nome": "Braços Mortais",
+   "tipo": "transformacao",
+   "descricao": "Força nos braços (detalhes pouco conhecidos).",
+   "maestria": 5,
+   "efeitos": [
+    {
+     "tipo": "fortalecimento",
+     "rank": 5
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "estamina",
+     "rank": 1
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "direto",
+    "trabalhador",
+    "inútil contra vilões fluidos"
+   ]
+  },
+  "rotina": [
+   {
+    "dias": "uteis",
+    "blocos": {
+     "tarde": "rua_comercial"
+    }
+   }
+  ]
+ },
+ {
+  "id": "gran_torino",
+  "nome": "Sorahiko Torino",
+  "alias": "Gran Torino",
+  "grupo": "Pro (aposentado)",
+  "idade": 88,
+  "tier": "elite",
+  "nivel": 15,
+  "xp": 10500,
+  "atributos": {
+   "FOR": 3,
+   "AGI": 6,
+   "VIG": 1,
+   "INT": 4,
+   "INS": 5,
+   "PRE": 2
+  },
+  "pericias": {
+   "luta": 6,
+   "acrobacia": 6,
+   "percepcao": 4
+  },
+  "quirk": {
+   "nome": "Jato",
+   "tipo": "mutante",
+   "descricao": "Expele ar pelos pés; ricocheteia pelas paredes.",
+   "maestria": 9,
+   "efeitos": [
+    {
+     "tipo": "mobilidade",
+     "rank": 7
+    },
+    {
+     "tipo": "fortalecimento",
+     "rank": 5
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "estamina",
+     "rank": 2,
+     "descricao": "Idade"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "finge senilidade",
+    "ama taiyaki",
+    "professor brutal de All Might"
+   ]
+  },
+  "rotina": []
+ },
+ {
+  "id": "nighteye",
+  "nome": "Mirai Sasaki",
+  "alias": "Sir Nighteye",
+  "grupo": "Pro",
+  "idade": 39,
+  "tier": "pro",
+  "nivel": 13,
+  "xp": 7800,
+  "atributos": {
+   "FOR": 2,
+   "AGI": 3,
+   "VIG": 2,
+   "INT": 5,
+   "INS": 5,
+   "PRE": 2
+  },
+  "pericias": {
+   "investigacao": 6,
+   "percepcao": 4,
+   "pontaria": 4
+  },
+  "quirk": {
+   "nome": "Previsão",
+   "tipo": "emissor",
+   "descricao": "Toca alguém e vê o futuro dessa pessoa por 1 hora.",
+   "maestria": 8,
+   "efeitos": [
+    {
+     "tipo": "sensorial",
+     "rank": 6
+    },
+    {
+     "tipo": "utilidade",
+     "rank": 3
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "limite_uso",
+     "rank": 3,
+     "descricao": "1 uso por dia"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "rígido",
+    "obcecado por humor como valor",
+    "rompeu com All Might após prever sua morte"
+   ]
+  },
+  "segredos": "Viu All Might morrer num futuro próximo.",
+  "rotina": []
+ },
+ {
+  "id": "tsukauchi",
+  "nome": "Naomasa Tsukauchi",
+  "alias": "Detetive Tsukauchi",
+  "grupo": "Polícia",
+  "idade": 33,
+  "tier": "civil",
+  "nivel": 8,
+  "xp": 2800,
+  "atributos": {
+   "FOR": 1,
+   "AGI": 1,
+   "VIG": 1,
+   "INT": 4,
+   "INS": 4,
+   "PRE": 3
+  },
+  "pericias": {
+   "investigacao": 6,
+   "lei_heroica": 4,
+   "persuasao": 4,
+   "percepcao": 4
+  },
+  "quirk": {
+   "nome": "Lie Detector",
+   "tipo": "emissor",
+   "descricao": "Sabe quando alguém mente para ele.",
+   "maestria": 6,
+   "efeitos": [
+    {
+     "tipo": "sensorial",
+     "rank": 5
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "gatilho",
+     "rank": 1,
+     "descricao": "Precisa ouvir a afirmação diretamente"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "calmo",
+    "justo",
+    "amigo pessoal de All Might"
+   ]
+  },
+  "rotina": [
+   {
+    "dias": "uteis",
+    "blocos": {
+     "manha": "delegacia_musutafu",
+     "tarde": "delegacia_musutafu"
+    }
+   }
+  ]
+ }
+]

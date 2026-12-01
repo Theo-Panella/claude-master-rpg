@@ -1,0 +1,26 @@
+{
+  "primavera": [
+    {"txt": "Céu limpo, cerejeiras soltando pétalas. Agradável.", "peso": 4},
+    {"txt": "Garoa fina o dia todo. Ruas escorregadias.", "peso": 2},
+    {"txt": "Vento forte vindo do mar.", "peso": 1},
+    {"txt": "Nublado e abafado.", "peso": 2}
+  ],
+  "verao": [
+    {"txt": "Calor de 34°C, cigarras ensurdecedoras. Fadiga sobe mais rápido ao ar livre.", "peso": 4},
+    {"txt": "Tempestade de verão no fim da tarde; trovões.", "peso": 2},
+    {"txt": "Estação das chuvas: chuva constante e umidade sufocante.", "peso": 2},
+    {"txt": "Alerta de tufão. Escolas podem fechar.", "peso": 1}
+  ],
+  "outono": [
+    {"txt": "Céu alto e azul, folhas vermelhas. Clima perfeito para treinar.", "peso": 4},
+    {"txt": "Chuva fria e cinzenta.", "peso": 2},
+    {"txt": "Neblina densa de manhã; visibilidade baixa.", "peso": 1},
+    {"txt": "Vento frio cortante.", "peso": 2}
+  ],
+  "inverno": [
+    {"txt": "Frio seco de 3°C, céu limpo.", "peso": 4},
+    {"txt": "Neve leve cobrindo as calçadas.", "peso": 2},
+    {"txt": "Chuva gelada. Todo mundo com pressa.", "peso": 2},
+    {"txt": "Nevasca. Trens atrasados.", "peso": 1}
+  ]
+}

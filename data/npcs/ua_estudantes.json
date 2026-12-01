@@ -1,0 +1,989 @@
+[
+ {
+  "id": "midoriya",
+  "nome": "Izuku Midoriya",
+  "alias": "Deku",
+  "grupo": "1-A (futuro)",
+  "idade": 14,
+  "tier": "civil",
+  "nivel": 1,
+  "xp": 0,
+  "atributos": {
+   "FOR": 0,
+   "AGI": 1,
+   "VIG": 1,
+   "INT": 4,
+   "INS": 3,
+   "PRE": 1
+  },
+  "pericias": {
+   "conhecimento_quirks": 6,
+   "investigacao": 4,
+   "percepcao": 2,
+   "lei_heroica": 4
+  },
+  "quirk": {
+   "sem_quirk": true
+  },
+  "personalidade": {
+   "tracos": [
+    "murmura análises sem parar",
+    "chorão, mas nunca desiste",
+    "age antes de pensar quando alguém precisa de ajuda",
+    "idolatra All Might"
+   ],
+   "fala": "Gagueja com estranhos; vira uma metralhadora de palavras ao falar de quirks."
+  },
+  "objetivos": "Ano Zero: provar que um sem-quirk pode ser herói. Após 15/04 (se o canon seguir): treinar em segredo com All Might na praia Dagobah.",
+  "segredos": "Se o canon seguir: receberá o One For All em 26/02/2031. Nunca conta isso a ninguém.",
+  "afinidade_inicial": 5,
+  "cresce": {
+   "xp_semana": 30,
+   "de": "2030-04-17T00:00",
+   "max_nivel": 12,
+   "auto_atributo": "FOR",
+   "requer": [
+    "deku_treina_dagobah"
+   ]
+  },
+  "rotina": [
+   {
+    "ate": "2031-03-15T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "aldera"
+    }
+   },
+   {
+    "de": "2030-04-17T00:00",
+    "ate": "2031-02-25T23:59",
+    "dias": "todos",
+    "blocos": {
+     "madrugada": "praia_dagobah",
+     "tarde": "praia_dagobah"
+    },
+    "requer": [
+     "deku_treina_dagobah"
+    ]
+   },
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    },
+    "requer": [
+     "deku_tem_ofa"
+    ]
+   },
+   {
+    "de": "2031-08-15T00:00",
+    "dias": "todos",
+    "blocos": {
+     "noite": "ua_campus"
+    },
+    "requer": [
+     "deku_tem_ofa"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bakugo",
+  "nome": "Katsuki Bakugo",
+  "grupo": "1-A (futuro)",
+  "idade": 14,
+  "tier": "estudante",
+  "nivel": 6,
+  "xp": 1500,
+  "atributos": {
+   "FOR": 3,
+   "AGI": 3,
+   "VIG": 3,
+   "INT": 3,
+   "INS": 3,
+   "PRE": 2
+  },
+  "pericias": {
+   "luta": 4,
+   "acrobacia": 4,
+   "intimidacao": 4,
+   "atletismo": 2,
+   "pontaria": 2
+  },
+  "quirk": {
+   "nome": "Explosão",
+   "tipo": "emissor",
+   "descricao": "Suor de nitroglicerina nas palmas; explosões que também o propulsionam.",
+   "maestria": 4,
+   "efeitos": [
+    {
+     "tipo": "dano",
+     "rank": 4
+    },
+    {
+     "tipo": "mobilidade",
+     "rank": 3
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "sobrecarga",
+     "rank": 1,
+     "descricao": "Pulsos e braços doem com explosões grandes"
+    }
+   ]
+  },
+  "tecnicas": [
+   {
+    "nome": "AP Shot",
+    "efeito": "dano",
+    "bonus": 1,
+    "pericia": "pontaria",
+    "descricao": "Explosão concentrada como um tiro."
+   },
+   {
+    "nome": "Howitzer Impact",
+    "efeito": "dano",
+    "bonus": 2,
+    "area": true,
+    "descricao": "Giro aéreo que vira um míssil (Ano 1)."
+   }
+  ],
+  "personalidade": {
+   "tracos": [
+    "arrogante",
+    "competitivo até a obsessão",
+    "genial em combate",
+    "despreza quem considera fraco",
+    "sob tudo isso, medo de não ser o melhor"
+   ],
+   "fala": "Grita. Xinga. Chama todo mundo de 'extra' ou apelido humilhante."
+  },
+  "objetivos": "Ser o único da Aldera a entrar na U.A. e superar All Might.",
+  "segredos": "A existência de Midoriya o incomoda mais do que admite. Respeita quem não recua diante dele.",
+  "afinidade_inicial": -10,
+  "cresce": {
+   "xp_semana": 25,
+   "max_nivel": 14,
+   "auto_atributo": "AGI"
+  },
+  "rotina": [
+   {
+    "ate": "2031-03-15T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "aldera"
+    }
+   },
+   {
+    "ate": "2031-03-15T00:00",
+    "dias": "fds",
+    "blocos": {
+     "tarde": "rua_comercial"
+    }
+   },
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   },
+   {
+    "de": "2031-08-15T00:00",
+    "dias": "todos",
+    "blocos": {
+     "noite": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "todoroki",
+  "nome": "Shoto Todoroki",
+  "grupo": "1-A (futuro)",
+  "idade": 14,
+  "tier": "estudante",
+  "nivel": 7,
+  "xp": 2100,
+  "atributos": {
+   "FOR": 2,
+   "AGI": 3,
+   "VIG": 3,
+   "INT": 3,
+   "INS": 3,
+   "PRE": 1
+  },
+  "pericias": {
+   "luta": 4,
+   "lei_heroica": 2,
+   "percepcao": 2,
+   "resgate": 2
+  },
+  "quirk": {
+   "nome": "Meio-Frio Meio-Quente",
+   "tipo": "emissor",
+   "descricao": "Gelo pelo lado direito, fogo pelo esquerdo. Recusa-se a usar o fogo (herança de Endeavor).",
+   "maestria": 4,
+   "efeitos": [
+    {
+     "tipo": "controle",
+     "rank": 5,
+     "descricao": "geleiras que prendem"
+    },
+    {
+     "tipo": "dano",
+     "rank": 4,
+     "descricao": "gelo (fogo selado)"
+    },
+    {
+     "tipo": "defesa",
+     "rank": 1
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "condicao",
+     "rank": 2,
+     "condicao": "hipotermia",
+     "descricao": "Sem usar o fogo, o frio o consome"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "frio e distante",
+    "ódio pelo pai",
+    "honesto até a grosseria",
+    "solitário"
+   ],
+   "fala": "Frases curtas, sem emoção aparente."
+  },
+  "objetivos": "Tornar-se nº1 usando só o lado da mãe, para negar Endeavor.",
+  "segredos": "Cicatriz causada pela mãe, internada por Endeavor. Irmão mais velho 'morto' (Dabi).",
+  "afinidade_inicial": 0,
+  "cresce": {
+   "xp_semana": 25,
+   "max_nivel": 14
+  },
+  "rotina": [
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   },
+   {
+    "de": "2031-08-15T00:00",
+    "dias": "todos",
+    "blocos": {
+     "noite": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "yaoyorozu",
+  "nome": "Momo Yaoyorozu",
+  "grupo": "1-A (futuro)",
+  "idade": 14,
+  "tier": "estudante",
+  "nivel": 5,
+  "xp": 1000,
+  "atributos": {
+   "FOR": 1,
+   "AGI": 1,
+   "VIG": 2,
+   "INT": 5,
+   "INS": 2,
+   "PRE": 2
+  },
+  "pericias": {
+   "investigacao": 4,
+   "tecnologia": 4,
+   "lei_heroica": 4,
+   "medicina": 2,
+   "persuasao": 2
+  },
+  "quirk": {
+   "nome": "Criação",
+   "tipo": "emissor",
+   "descricao": "Cria objetos não-vivos a partir dos lipídios do corpo, se souber a estrutura molecular.",
+   "maestria": 3,
+   "efeitos": [
+    {
+     "tipo": "utilidade",
+     "rank": 5
+    },
+    {
+     "tipo": "defesa",
+     "rank": 2
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "estamina",
+     "rank": 2,
+     "descricao": "Consome gordura corporal; precisa comer"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "educada e rica",
+    "insegura sob pressão",
+    "líder estratégica",
+    "ingênua sobre gente comum"
+   ]
+  },
+  "objetivos": "Provar que mereceu a recomendação.",
+  "afinidade_inicial": 0,
+  "cresce": {
+   "xp_semana": 20,
+   "max_nivel": 12
+  },
+  "rotina": [
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "uraraka",
+  "nome": "Ochaco Uraraka",
+  "grupo": "1-A (futuro)",
+  "idade": 14,
+  "tier": "civil",
+  "nivel": 3,
+  "xp": 300,
+  "atributos": {
+   "FOR": 1,
+   "AGI": 2,
+   "VIG": 2,
+   "INT": 1,
+   "INS": 2,
+   "PRE": 2
+  },
+  "pericias": {
+   "luta": 2,
+   "resgate": 2,
+   "persuasao": 2
+  },
+  "quirk": {
+   "nome": "Gravidade Zero",
+   "tipo": "emissor",
+   "descricao": "Anula a gravidade do que toca com as cinco pontas dos dedos.",
+   "maestria": 2,
+   "efeitos": [
+    {
+     "tipo": "controle",
+     "rank": 3,
+     "descricao": "fazer flutuar"
+    },
+    {
+     "tipo": "utilidade",
+     "rank": 2
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "condicao",
+     "rank": 2,
+     "condicao": "nauseado",
+     "descricao": "Passar do limite de peso dá náusea"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "gentil e otimista",
+    "quer ser herói pelo dinheiro — para os pais",
+    "determinada"
+   ]
+  },
+  "objetivos": "Ganhar dinheiro para a família da construtora falida.",
+  "afinidade_inicial": 5,
+  "cresce": {
+   "xp_semana": 20,
+   "max_nivel": 12
+  },
+  "rotina": [
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "iida",
+  "nome": "Tenya Iida",
+  "grupo": "1-A (futuro)",
+  "idade": 14,
+  "tier": "estudante",
+  "nivel": 5,
+  "xp": 1000,
+  "atributos": {
+   "FOR": 2,
+   "AGI": 3,
+   "VIG": 3,
+   "INT": 3,
+   "INS": 1,
+   "PRE": 2
+  },
+  "pericias": {
+   "atletismo": 4,
+   "lei_heroica": 4,
+   "luta": 2
+  },
+  "quirk": {
+   "nome": "Motor",
+   "tipo": "mutante",
+   "descricao": "Motores nas panturrilhas; velocidade e chutes devastadores.",
+   "maestria": 3,
+   "efeitos": [
+    {
+     "tipo": "mobilidade",
+     "rank": 4
+    },
+    {
+     "tipo": "fortalecimento",
+     "rank": 3
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "gatilho",
+     "rank": 1,
+     "descricao": "Combustível: suco de laranja; motores falham sem ele"
+    }
+   ]
+  },
+  "tecnicas": [
+   {
+    "nome": "Recipro Burst",
+    "efeito": "fortalecimento",
+    "bonus": 2,
+    "descricao": "Supervelocidade breve; motores travam depois."
+   }
+  ],
+  "personalidade": {
+   "tracos": [
+    "certinho ao extremo",
+    "gestos robóticos",
+    "senso de dever",
+    "admira o irmão Ingenium"
+   ]
+  },
+  "objetivos": "Ser um herói como o irmão.",
+  "segredos": "Após o ataque de Stain ao irmão (Ano 1), busca vingança.",
+  "afinidade_inicial": 0,
+  "cresce": {
+   "xp_semana": 20,
+   "max_nivel": 12
+  },
+  "rotina": [
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "kirishima",
+  "nome": "Eijiro Kirishima",
+  "grupo": "1-A (futuro)",
+  "idade": 14,
+  "tier": "civil",
+  "nivel": 3,
+  "xp": 300,
+  "atributos": {
+   "FOR": 3,
+   "AGI": 1,
+   "VIG": 3,
+   "INT": 0,
+   "INS": 1,
+   "PRE": 2
+  },
+  "pericias": {
+   "luta": 4,
+   "atletismo": 2
+  },
+  "quirk": {
+   "nome": "Endurecimento",
+   "tipo": "transformacao",
+   "descricao": "Pele dura como pedra.",
+   "maestria": 2,
+   "efeitos": [
+    {
+     "tipo": "defesa",
+     "rank": 3
+    },
+    {
+     "tipo": "fortalecimento",
+     "rank": 2
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "estamina",
+     "rank": 1
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "leal",
+    "ama 'masculinidade' no sentido de coragem",
+    "inseguro com o passado (congelou diante de vilão no fundamental)"
+   ]
+  },
+  "objetivos": "Ser um herói que não hesita, como Crimson Riot.",
+  "afinidade_inicial": 10,
+  "cresce": {
+   "xp_semana": 20,
+   "max_nivel": 12
+  },
+  "rotina": [
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tsuyu",
+  "nome": "Tsuyu Asui",
+  "grupo": "1-A (futuro)",
+  "idade": 14,
+  "tier": "civil",
+  "nivel": 3,
+  "xp": 300,
+  "atributos": {
+   "FOR": 1,
+   "AGI": 3,
+   "VIG": 2,
+   "INT": 1,
+   "INS": 3,
+   "PRE": 1
+  },
+  "pericias": {
+   "acrobacia": 4,
+   "furtividade": 2,
+   "resgate": 2,
+   "sobrevivencia": 2
+  },
+  "quirk": {
+   "nome": "Sapo",
+   "tipo": "mutante",
+   "descricao": "Tudo que um sapo faz: língua longa, salto, nado, camuflagem.",
+   "maestria": 2,
+   "efeitos": [
+    {
+     "tipo": "mobilidade",
+     "rank": 3
+    },
+    {
+     "tipo": "utilidade",
+     "rank": 2
+    },
+    {
+     "tipo": "sensorial",
+     "rank": 1
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "condicao",
+     "rank": 1,
+     "condicao": "atordoado",
+     "descricao": "Frio a deixa sonolenta"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "fala o que pensa",
+    "calma em crises",
+    "'Kero'"
+   ]
+  },
+  "afinidade_inicial": 5,
+  "cresce": {
+   "xp_semana": 18,
+   "max_nivel": 11
+  },
+  "rotina": [
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "kaminari",
+  "nome": "Denki Kaminari",
+  "grupo": "1-A (futuro)",
+  "idade": 14,
+  "tier": "civil",
+  "nivel": 3,
+  "xp": 300,
+  "atributos": {
+   "FOR": 1,
+   "AGI": 2,
+   "VIG": 2,
+   "INT": -1,
+   "INS": 1,
+   "PRE": 3
+  },
+  "pericias": {
+   "performance": 2,
+   "persuasao": 2
+  },
+  "quirk": {
+   "nome": "Eletrificação",
+   "tipo": "emissor",
+   "descricao": "Envolve o corpo em eletricidade; sem controle de direção.",
+   "maestria": 2,
+   "efeitos": [
+    {
+     "tipo": "dano",
+     "rank": 4
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "condicao",
+     "rank": 2,
+     "condicao": "abobado",
+     "descricao": "Passar de 1.3 milhão de volts frita o cérebro"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "mulherengo trapalhão",
+    "engraçado",
+    "mais leal do que parece"
+   ]
+  },
+  "afinidade_inicial": 10,
+  "cresce": {
+   "xp_semana": 18,
+   "max_nivel": 11
+  },
+  "rotina": [
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "jiro",
+  "nome": "Kyoka Jiro",
+  "grupo": "1-A (futuro)",
+  "idade": 14,
+  "tier": "civil",
+  "nivel": 3,
+  "xp": 300,
+  "atributos": {
+   "FOR": 0,
+   "AGI": 2,
+   "VIG": 1,
+   "INT": 2,
+   "INS": 3,
+   "PRE": 1
+  },
+  "pericias": {
+   "percepcao": 4,
+   "performance": 2,
+   "furtividade": 2
+  },
+  "quirk": {
+   "nome": "Earphone Jack",
+   "tipo": "mutante",
+   "descricao": "Plugues nas orelhas que ouvem vibrações e disparam o próprio batimento.",
+   "maestria": 2,
+   "efeitos": [
+    {
+     "tipo": "sensorial",
+     "rank": 3
+    },
+    {
+     "tipo": "dano",
+     "rank": 2
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "estamina",
+     "rank": 1
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "sarcástica",
+    "ama música e tem vergonha disso",
+    "confiável"
+   ]
+  },
+  "afinidade_inicial": 0,
+  "cresce": {
+   "xp_semana": 18,
+   "max_nivel": 11
+  },
+  "rotina": [
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tokoyami",
+  "nome": "Fumikage Tokoyami",
+  "grupo": "1-A (futuro)",
+  "idade": 14,
+  "tier": "estudante",
+  "nivel": 4,
+  "xp": 600,
+  "atributos": {
+   "FOR": 1,
+   "AGI": 2,
+   "VIG": 2,
+   "INT": 2,
+   "INS": 2,
+   "PRE": 2
+  },
+  "pericias": {
+   "luta": 2,
+   "intimidacao": 2,
+   "furtividade": 2
+  },
+  "quirk": {
+   "nome": "Dark Shadow",
+   "tipo": "emissor",
+   "descricao": "Uma criatura de sombra senciente que luta por ele; mais forte no escuro, incontrolável no breu total.",
+   "maestria": 3,
+   "efeitos": [
+    {
+     "tipo": "dano",
+     "rank": 3
+    },
+    {
+     "tipo": "defesa",
+     "rank": 2
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "condicao",
+     "rank": 2,
+     "condicao": "assustado",
+     "descricao": "No escuro total, Dark Shadow se descontrola"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "dramático gótico",
+    "honrado",
+    "fala em metáforas sombrias"
+   ]
+  },
+  "afinidade_inicial": 0,
+  "cresce": {
+   "xp_semana": 20,
+   "max_nivel": 12
+  },
+  "rotina": [
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "shinso",
+  "nome": "Hitoshi Shinso",
+  "grupo": "Curso Geral (futuro)",
+  "idade": 14,
+  "tier": "civil",
+  "nivel": 3,
+  "xp": 300,
+  "atributos": {
+   "FOR": 1,
+   "AGI": 1,
+   "VIG": 1,
+   "INT": 2,
+   "INS": 2,
+   "PRE": 3
+  },
+  "pericias": {
+   "enganacao": 4,
+   "persuasao": 2,
+   "percepcao": 2
+  },
+  "quirk": {
+   "nome": "Lavagem Cerebral",
+   "tipo": "emissor",
+   "descricao": "Quem responde a ele fica sob seu controle até sofrer um choque.",
+   "maestria": 2,
+   "efeitos": [
+    {
+     "tipo": "controle",
+     "rank": 4
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "gatilho",
+     "rank": 2,
+     "descricao": "O alvo precisa responder verbalmente"
+    },
+    {
+     "tipo": "fisico",
+     "rank": 1,
+     "descricao": "Estigma: 'quirk de vilão'"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "cansado do mundo",
+    "olheiras",
+    "ressentido com o rótulo de vilão",
+    "quer provar valor"
+   ]
+  },
+  "objetivos": "Entrar no curso heroico apesar do exame que só premia quirks de combate.",
+  "afinidade_inicial": 0,
+  "cresce": {
+   "xp_semana": 15,
+   "max_nivel": 10
+  },
+  "rotina": [
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus"
+    }
+   }
+  ]
+ },
+ {
+  "id": "hatsume",
+  "nome": "Mei Hatsume",
+  "grupo": "Curso de Suporte (futuro)",
+  "idade": 14,
+  "tier": "civil",
+  "nivel": 3,
+  "xp": 300,
+  "atributos": {
+   "FOR": 1,
+   "AGI": 1,
+   "VIG": 1,
+   "INT": 5,
+   "INS": 2,
+   "PRE": 1
+  },
+  "pericias": {
+   "oficio": 6,
+   "tecnologia": 6
+  },
+  "quirk": {
+   "nome": "Zoom",
+   "tipo": "mutante",
+   "descricao": "Enxerga com zoom a 5 km.",
+   "maestria": 2,
+   "efeitos": [
+    {
+     "tipo": "sensorial",
+     "rank": 3
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "fisico",
+     "rank": 1,
+     "descricao": "Pupilas em mira; nenhum filtro social"
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "obcecada por seus 'bebês' (invenções)",
+    "zero noção de espaço pessoal",
+    "usa qualquer um como vitrine"
+   ]
+  },
+  "objetivos": "Ser contratada por uma grande empresa de suporte.",
+  "afinidade_inicial": 10,
+  "rotina": [
+   {
+    "de": "2031-04-07T00:00",
+    "dias": "uteis",
+    "fora_ferias": true,
+    "blocos": {
+     "manha": "ua_campus",
+     "tarde": "ua_campus",
+     "noite": "ua_campus"
+    }
+   }
+  ]
+ }
+]

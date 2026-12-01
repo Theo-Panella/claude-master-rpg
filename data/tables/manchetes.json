@@ -1,0 +1,22 @@
+[
+  {"txt": "{heroi} prende {vilao} em {bairro}; danos estimados em {n} milhões de ienes.", "peso": 5, "tipo": "herois"},
+  {"txt": "Pesquisa: {n}0% dos jovens querem ser heróis; especialistas falam em 'bolha da profissão'.", "peso": 2, "tipo": "sociedade"},
+  {"txt": "{heroi_top} aparece em propaganda de energético; vendas sobem {n}00%.", "peso": 2, "tipo": "celebridade"},
+  {"txt": "Assalto em loja de conveniência de {bairro}; dono reagiu com o próprio quirk e agora responde por uso irregular.", "peso": 3, "tipo": "lei"},
+  {"txt": "Debate na TV: pessoas sem quirk deveriam ter cotas em profissões de risco?", "peso": 1, "tipo": "sociedade"},
+  {"txt": "Agência de heróis de {bairro} fecha por falta de patrocínio; {n} sidekicks desempregados.", "peso": 2, "tipo": "herois"},
+  {"txt": "Polícia apreende carregamento de suportes ilegais em {bairro}.", "peso": 2, "tipo": "crime"},
+  {"txt": "Jovem com quirk 'vilanesco' é barrado em escola particular; pais processam.", "peso": 2, "tipo": "sociedade"},
+  {"txt": "{heroi} é criticado por demorar {n} minutos para chegar a incidente em {bairro}.", "peso": 3, "tipo": "herois"},
+  {"txt": "All Might salva {n}0 pessoas em desabamento sorrindo; 'Está tudo bem! Por quê? Porque eu estou aqui!'", "peso": 3, "tipo": "herois", "bloqueado_por": ["all_might_aposentado"]},
+  {"txt": "Fã de All Might acampa {n} dias em frente a agência vazia; 'Ele nunca aparece aqui', admite porteiro.", "peso": 1, "tipo": "celebridade", "bloqueado_por": ["all_might_aposentado"]},
+  {"txt": "Taxa de criminalidade em queda pelo {n}º ano seguido — 'Efeito Símbolo da Paz', dizem analistas.", "peso": 2, "tipo": "sociedade", "bloqueado_por": ["all_might_aposentado"]},
+  {"txt": "Desde a aposentadoria de All Might, crimes violentos sobem {n}0% em {bairro}.", "peso": 4, "tipo": "crime", "requer": ["all_might_aposentado"]},
+  {"txt": "'Liga dos Vilões' ganha seguidores na internet; vídeo com discurso de Stain tem {n} milhões de views.", "peso": 3, "tipo": "crime", "requer": ["ideologia_stain_viral"]},
+  {"txt": "Ranking de popularidade: alunos da U.A. já têm fã-clubes após o Festival Esportivo.", "peso": 2, "tipo": "celebridade", "requer": ["ano_letivo_ua"]},
+  {"txt": "Vigilante mascarado impede assalto em {bairro}; polícia promete prendê-lo 'como qualquer criminoso'.", "peso": 2, "tipo": "lei"},
+  {"txt": "Hospital de {bairro} sem médicos com quirk de cura; fila de {n} semanas.", "peso": 1, "tipo": "sociedade"},
+  {"txt": "Empresa de suportes lança luvas que reduzem o recuo de quirks de emissão; preço: {n}0.000 ienes.", "peso": 1, "tipo": "tecnologia"},
+  {"txt": "Gangue juvenil usa quirks em racha de motos em {bairro}; {n} feridos.", "peso": 2, "tipo": "crime"},
+  {"txt": "Herói Ingenium recruta sidekicks; mais de {n}00 candidatos.", "peso": 1, "tipo": "herois", "bloqueado_por": ["stain_preso"]}
+]

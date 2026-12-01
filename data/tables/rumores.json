@@ -1,0 +1,104 @@
+[
+ {
+  "txt": "Dizem que tem um garoto magrelo arrastando geladeiras na praia Dagobah todo dia de madrugada. Louco.",
+  "verdade": true,
+  "requer": [
+   "deku_treina_dagobah"
+  ],
+  "gancho": "Midoriya treinando; Toshinori Yagi supervisiona."
+ },
+ {
+  "txt": "Um esqueleto de terno amarelo foi visto tossindo sangue perto da praia. Fantasma?",
+  "verdade": true,
+  "requer": [
+   "deku_treina_dagobah"
+  ],
+  "gancho": "A forma real de All Might."
+ },
+ {
+  "txt": "Kuroiwa paga 5.000 ienes por uma 'entrega' simples. Ninguém pergunta o que tem na caixa.",
+  "verdade": true,
+  "gancho": "Porta de entrada para a gangue_local."
+ },
+ {
+  "txt": "O velho Okabe já foi sidekick do Crimson Riot. Hoje mal se aguenta de pé.",
+  "verdade": false,
+  "gancho": "Okabe foi sidekick de um herói menor; a verdade é mais triste."
+ },
+ {
+  "txt": "Tem uma droga que deixa o quirk dez vezes mais forte. Chamam de Trigger.",
+  "verdade": true,
+  "gancho": "Mercado negro no distrito industrial."
+ },
+ {
+  "txt": "Ouvi dizer que a U.A. dá pontos escondidos no exame. Ninguém sabe pelo quê.",
+  "verdade": true,
+  "gancho": "Pontos de resgate."
+ },
+ {
+  "txt": "O Herói Assassino só mata quem é herói por dinheiro. Tem gente que acha justo.",
+  "verdade": true,
+  "gancho": "Ideologia de Stain."
+ },
+ {
+  "txt": "Um bar em Kamino só abre a porta se você for 'convidado'. Quem entra não volta igual.",
+  "verdade": true,
+  "requer": [
+   "liga_recrutando"
+  ],
+  "gancho": "Esconderijo da Liga."
+ },
+ {
+  "txt": "Vendem balas que apagam quirks para sempre. Yakuza.",
+  "verdade": true,
+  "requer": [
+   "balas_antiquirk_existem"
+  ],
+  "gancho": "Shie Hassaikai."
+ },
+ {
+  "txt": "A dona da konbini Tsuchida enxerga no escuro. Por isso nunca acende a luz dos fundos.",
+  "verdade": true
+ },
+ {
+  "txt": "O detetive Morimoto aceita dinheiro para 'perder' fichas.",
+  "verdade": false,
+  "gancho": "Morimoto é honesto, mas cínico — o boato é plantado por Kuroiwa."
+ },
+ {
+  "txt": "Mio Kagawa, a do cursinho, já tem carta de recomendação garantida.",
+  "verdade": false,
+  "gancho": "Ela mentiu para assustar concorrentes."
+ },
+ {
+  "txt": "O Dr. Ishida trata qualquer um, até vilão, se pagar.",
+  "verdade": true
+ },
+ {
+  "txt": "Endeavor treina o filho mais novo até ele desmaiar. Vizinhos ouvem gritos.",
+  "verdade": true,
+  "gancho": "Família Todoroki."
+ },
+ {
+  "txt": "Hawks é rápido demais para ser só um herói. Trabalha para alguém.",
+  "verdade": true,
+  "gancho": "Comissão de Segurança Pública."
+ },
+ {
+  "txt": "Tem um Vilão de Lodo nos esgotos perto da Aldera. Pegou um cachorro.",
+  "verdade": true,
+  "gancho": "Antes de 15/04 o Vilão de Lodo está à solta.",
+  "bloqueado_por": [
+   "lodo_em_garrafa"
+  ]
+ },
+ {
+  "txt": "Os robôs do exame da U.A. são do mesmo fabricante dos robôs de demolição do porto.",
+  "verdade": false
+ },
+ {
+  "txt": "Uma menina de olhos amarelos e sorriso estranho está sendo procurada por 'ferimentos com perfuração'. Ela gosta de sangue.",
+  "verdade": true,
+  "gancho": "Himiko Toga, foragida."
+ }
+]

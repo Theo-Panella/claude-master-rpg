@@ -1,0 +1,8 @@
+{
+  "sobrenomes": ["Sato", "Suzuki", "Takahashi", "Tanaka", "Watanabe", "Ito", "Yamamoto", "Nakamura", "Kobayashi", "Kato", "Yoshida", "Yamada", "Sasaki", "Yamaguchi", "Matsumoto", "Inoue", "Kimura", "Hayashi", "Shimizu", "Mori", "Ikeda", "Hashimoto", "Ishikawa", "Ogawa", "Okada", "Goto", "Hasegawa", "Murakami", "Kondo", "Ishii", "Saito", "Sakamoto", "Endo", "Aoki", "Fujii", "Nishimura", "Fukuda", "Ota", "Miura", "Takeuchi"],
+  "nomes": ["Haruto", "Yuto", "Sota", "Ren", "Riku", "Kaito", "Hinata", "Takumi", "Daiki", "Kenta", "Yui", "Aoi", "Hina", "Rin", "Sakura", "Mei", "Yuna", "Akari", "Nanami", "Saki", "Kenji", "Hiroshi", "Takeshi", "Makoto", "Naoki", "Ayumi", "Emi", "Kaori", "Megumi", "Tomoko"],
+  "bairros": ["Tatooin", "Musutafu Norte", "Hinode", "distrito industrial", "Kiyashi", "Hosu", "Naruhata", "Shizuoka", "Kamino", "Yokohama", "Hosu Leste", "Dagobah"],
+  "herois_menores": ["Backdraft", "Death Arms", "Kamui Woods", "Mt. Lady", "Manual", "Native", "Ingenium", "Fat Gum", "Crimson Riot (fã-clube)", "Uwabami", "Gang Orca", "Ryukyu", "Captain Celebrity", "Rock Lock", "Sand Hero", "Wash", "Pixie-Bob", "Tiger", "Mandalay", "Snipe"],
+  "herois_top": ["All Might", "Endeavor", "Hawks", "Best Jeanist", "Edgeshot", "Mirko", "Crust"],
+  "alcunhas_viloes": ["o Homem-Ácido", "a Gangue dos Chifres", "o Ladrão de Vidro", "o 'Bomba-Relógio'", "a Dupla Elástica", "o Gigante de Aço", "um vilão com quirk de lâminas", "um assaltante invisível", "um mutante descontrolado", "um ex-sidekick que virou criminoso"]
+}

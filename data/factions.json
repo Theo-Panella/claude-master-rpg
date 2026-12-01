@@ -1,0 +1,11 @@
+[
+  {"id": "ua", "nome": "U.A. (Colégio Yuuei)", "descricao": "A escola de heróis nº1 do Japão. Exigente, midiática e alvo preferido de vilões.", "relevancia_minima": 30, "rivais": ["liga"]},
+  {"id": "comissao", "nome": "Comissão de Segurança Pública", "descricao": "Regula licenças e o sistema de heróis. Pragmática até a sombra.", "relevancia_minima": 400, "rivais": []},
+  {"id": "policia", "nome": "Polícia de Musutafu", "descricao": "Investigação e prisão. Não pode usar quirks em combate; depende dos heróis e se ressente disso.", "relevancia_minima": 0, "rivais": ["gangue_local", "yakuza"]},
+  {"id": "herois", "nome": "Heróis profissionais", "descricao": "Competição por ranking, patrocínios e casos.", "relevancia_minima": 120, "rivais": ["liga"]},
+  {"id": "midia", "nome": "Mídia", "descricao": "Jornais, TV, blogs e redes. Querem uma história, não necessariamente a verdade.", "relevancia_minima": 120, "rivais": []},
+  {"id": "civis", "nome": "Vizinhança / opinião pública", "descricao": "Pessoas comuns. Lembram de quem as ajudou e de quem quebrou a vitrine.", "relevancia_minima": 0, "rivais": []},
+  {"id": "liga", "nome": "Liga dos Vilões", "descricao": "Ainda nas sombras no Ano Zero. Recrutam os rejeitados pela sociedade.", "relevancia_minima": 400, "rivais": ["herois", "ua"]},
+  {"id": "yakuza", "nome": "Shie Hassaikai", "descricao": "Yakuza decadente sob Overhaul, buscando poder através de algo terrível.", "relevancia_minima": 400, "rivais": ["herois", "policia"]},
+  {"id": "gangue_local", "nome": "Gangue do Distrito Industrial", "descricao": "Pequenos criminosos com quirks que fazem serviços sujos para gente maior (Kuroiwa).", "relevancia_minima": 30, "rivais": ["policia"]}
+]

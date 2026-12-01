@@ -1,0 +1,499 @@
+[
+ {
+  "id": "capanga",
+  "generico": true,
+  "nome": "Capanga",
+  "tier": "civil",
+  "nivel": 2,
+  "grupo": "molde",
+  "atributos": {
+   "FOR": 2,
+   "AGI": 1,
+   "VIG": 1,
+   "INT": 0,
+   "INS": 0,
+   "PRE": 0
+  },
+  "pericias": {
+   "luta": 2,
+   "intimidacao": 2
+  },
+  "dano_base": "1d6",
+  "quirk": {
+   "nome": "Quirk menor",
+   "tipo": "transformacao",
+   "descricao": "Algo útil para briga (garras, pele dura, braço extra).",
+   "maestria": 1,
+   "efeitos": [
+    {
+     "tipo": "fortalecimento",
+     "rank": 1
+    }
+   ],
+   "drawbacks": []
+  },
+  "personalidade": {
+   "tracos": [
+    "covarde em desvantagem",
+    "foge se o chefe cair"
+   ]
+  },
+  "xp_recompensa": 15
+ },
+ {
+  "id": "estudante_valentao",
+  "generico": true,
+  "nome": "Valentão da escola",
+  "tier": "civil",
+  "nivel": 1,
+  "grupo": "molde",
+  "atributos": {
+   "FOR": 1,
+   "AGI": 1,
+   "VIG": 1,
+   "INT": 0,
+   "INS": 0,
+   "PRE": 1
+  },
+  "pericias": {
+   "intimidacao": 2
+  },
+  "quirk": {
+   "nome": "Quirk de colegial",
+   "tipo": "emissor",
+   "descricao": "Faíscas, espinhos, empurrão de vento.",
+   "maestria": 1,
+   "efeitos": [
+    {
+     "tipo": "dano",
+     "rank": 1
+    }
+   ],
+   "drawbacks": []
+  },
+  "personalidade": {
+   "tracos": [
+    "fanfarrão",
+    "recua se humilhado em público"
+   ]
+  },
+  "xp_recompensa": 8
+ },
+ {
+  "id": "membro_gangue",
+  "generico": true,
+  "nome": "Membro da gangue",
+  "tier": "civil",
+  "nivel": 3,
+  "grupo": "molde",
+  "atributos": {
+   "FOR": 2,
+   "AGI": 2,
+   "VIG": 1,
+   "INT": 0,
+   "INS": 1,
+   "PRE": 0
+  },
+  "pericias": {
+   "luta": 2,
+   "furtividade": 2,
+   "enganacao": 2
+  },
+  "dano_base": "1d6",
+  "quirk": {
+   "nome": "Quirk de rua",
+   "tipo": "emissor",
+   "descricao": "Quirk afiado pelo uso ilegal.",
+   "maestria": 2,
+   "efeitos": [
+    {
+     "tipo": "dano",
+     "rank": 2
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "estamina",
+     "rank": 1
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "leal a Kuroiwa",
+    "odeia polícia"
+   ]
+  },
+  "xp_recompensa": 20
+ },
+ {
+  "id": "vilao_de_rua",
+  "generico": true,
+  "nome": "Vilão de rua",
+  "tier": "estudante",
+  "nivel": 5,
+  "grupo": "molde",
+  "atributos": {
+   "FOR": 3,
+   "AGI": 1,
+   "VIG": 3,
+   "INT": 0,
+   "INS": 1,
+   "PRE": 1
+  },
+  "pericias": {
+   "luta": 2,
+   "intimidacao": 2
+  },
+  "quirk": {
+   "nome": "Quirk destrutivo",
+   "tipo": "transformacao",
+   "descricao": "Gigantismo parcial, braços de pedra, rajada de ácido.",
+   "maestria": 2,
+   "efeitos": [
+    {
+     "tipo": "dano",
+     "rank": 3
+    },
+    {
+     "tipo": "defesa",
+     "rank": 1
+    }
+   ],
+   "drawbacks": []
+  },
+  "personalidade": {
+   "tracos": [
+    "quer atenção",
+    "causa dano colateral",
+    "foge quando um pro chega"
+   ]
+  },
+  "xp_recompensa": 45
+ },
+ {
+  "id": "vilao_perigoso",
+  "generico": true,
+  "nome": "Vilão perigoso",
+  "tier": "pro",
+  "nivel": 9,
+  "grupo": "molde",
+  "atributos": {
+   "FOR": 3,
+   "AGI": 3,
+   "VIG": 3,
+   "INT": 2,
+   "INS": 2,
+   "PRE": 2
+  },
+  "pericias": {
+   "luta": 4,
+   "furtividade": 2,
+   "enganacao": 2
+  },
+  "quirk": {
+   "nome": "Quirk letal",
+   "tipo": "emissor",
+   "descricao": "Feito para matar.",
+   "maestria": 4,
+   "efeitos": [
+    {
+     "tipo": "dano",
+     "rank": 5
+    },
+    {
+     "tipo": "mobilidade",
+     "rank": 2
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "sobrecarga",
+     "rank": 1
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "calculista",
+    "faz reféns",
+    "não hesita"
+   ]
+  },
+  "xp_recompensa": 120
+ },
+ {
+  "id": "nomu_comum",
+  "generico": true,
+  "nome": "Nomu",
+  "tier": "pro",
+  "nivel": 10,
+  "grupo": "molde",
+  "pv_max_base": 140,
+  "atributos": {
+   "FOR": 5,
+   "AGI": 2,
+   "VIG": 5,
+   "INT": -1,
+   "INS": 1,
+   "PRE": -1
+  },
+  "pericias": {
+   "luta": 2
+  },
+  "quirk": {
+   "nome": "Quirks múltiplos implantados",
+   "tipo": "mutante",
+   "descricao": "Corpo artificial com 2–3 quirks roubados. Não pensa, obedece.",
+   "maestria": 4,
+   "efeitos": [
+    {
+     "tipo": "fortalecimento",
+     "rank": 5
+    },
+    {
+     "tipo": "defesa",
+     "rank": 3
+    },
+    {
+     "tipo": "cura",
+     "rank": 3
+    }
+   ],
+   "drawbacks": []
+  },
+  "personalidade": {
+   "tracos": [
+    "sem mente",
+    "obedece ordens simples",
+    "não sente dor"
+   ]
+  },
+  "xp_recompensa": 150
+ },
+ {
+  "id": "robo_1pt",
+  "generico": true,
+  "nome": "Robô de 1 ponto",
+  "tier": "civil",
+  "nivel": 1,
+  "grupo": "molde",
+  "pv_max_base": 8,
+  "defesa_base": 9,
+  "atributos": {
+   "FOR": 1,
+   "AGI": 1,
+   "VIG": 0,
+   "INT": -1,
+   "INS": 0,
+   "PRE": -1
+  },
+  "pericias": {},
+  "dano_base": "1d4",
+  "personalidade": {
+   "tracos": [
+    "MATAR. MATAR."
+   ]
+  },
+  "xp_recompensa": 3
+ },
+ {
+  "id": "robo_2pt",
+  "generico": true,
+  "nome": "Robô de 2 pontos",
+  "tier": "civil",
+  "nivel": 2,
+  "grupo": "molde",
+  "pv_max_base": 14,
+  "defesa_base": 10,
+  "atributos": {
+   "FOR": 2,
+   "AGI": 0,
+   "VIG": 1,
+   "INT": -1,
+   "INS": 0,
+   "PRE": -1
+  },
+  "pericias": {},
+  "dano_base": "1d6",
+  "xp_recompensa": 6
+ },
+ {
+  "id": "robo_3pt",
+  "generico": true,
+  "nome": "Robô de 3 pontos",
+  "tier": "estudante",
+  "nivel": 3,
+  "grupo": "molde",
+  "pv_max_base": 24,
+  "defesa_base": 11,
+  "atributos": {
+   "FOR": 3,
+   "AGI": 0,
+   "VIG": 2,
+   "INT": -1,
+   "INS": 1,
+   "PRE": -1
+  },
+  "pericias": {
+   "pontaria": 2
+  },
+  "dano_base": "1d8",
+  "xp_recompensa": 10
+ },
+ {
+  "id": "robo_zero",
+  "generico": true,
+  "nome": "Robô de 0 pontos (Gigante)",
+  "tier": "elite",
+  "nivel": 12,
+  "grupo": "molde",
+  "pv_max_base": 400,
+  "defesa_base": 8,
+  "atributos": {
+   "FOR": 6,
+   "AGI": -1,
+   "VIG": 6,
+   "INT": -1,
+   "INS": 0,
+   "PRE": -1
+  },
+  "pericias": {},
+  "dano_base": "4d10",
+  "personalidade": {
+   "tracos": [
+    "obstáculo, não inimigo",
+    "vale 0 pontos — fugir é o 'certo'"
+   ]
+  },
+  "xp_recompensa": 0
+ },
+ {
+  "id": "policial",
+  "generico": true,
+  "nome": "Policial",
+  "tier": "civil",
+  "nivel": 3,
+  "grupo": "molde",
+  "dano_base": "1d6",
+  "atributos": {
+   "FOR": 1,
+   "AGI": 1,
+   "VIG": 1,
+   "INT": 1,
+   "INS": 2,
+   "PRE": 1
+  },
+  "pericias": {
+   "lei_heroica": 2,
+   "investigacao": 2,
+   "percepcao": 2
+  },
+  "personalidade": {
+   "tracos": [
+    "proibido de usar quirk em combate",
+    "cansado",
+    "segue o protocolo"
+   ]
+  },
+  "xp_recompensa": 10
+ },
+ {
+  "id": "sidekick",
+  "generico": true,
+  "nome": "Sidekick",
+  "tier": "estudante",
+  "nivel": 6,
+  "grupo": "molde",
+  "atributos": {
+   "FOR": 2,
+   "AGI": 2,
+   "VIG": 2,
+   "INT": 1,
+   "INS": 2,
+   "PRE": 1
+  },
+  "pericias": {
+   "resgate": 2,
+   "luta": 2,
+   "lei_heroica": 2
+  },
+  "quirk": {
+   "nome": "Quirk de apoio",
+   "tipo": "emissor",
+   "descricao": "Útil, nada vistoso.",
+   "maestria": 3,
+   "efeitos": [
+    {
+     "tipo": "utilidade",
+     "rank": 3
+    },
+    {
+     "tipo": "dano",
+     "rank": 2
+    }
+   ],
+   "drawbacks": []
+  },
+  "personalidade": {
+   "tracos": [
+    "sobrecarregado",
+    "fiel ao chefe",
+    "sonha com a própria agência"
+   ]
+  },
+  "xp_recompensa": 50
+ },
+ {
+  "id": "heroi_menor",
+  "generico": true,
+  "nome": "Herói profissional",
+  "tier": "pro",
+  "nivel": 8,
+  "grupo": "molde",
+  "atributos": {
+   "FOR": 3,
+   "AGI": 2,
+   "VIG": 3,
+   "INT": 1,
+   "INS": 2,
+   "PRE": 2
+  },
+  "pericias": {
+   "luta": 4,
+   "resgate": 2,
+   "lei_heroica": 2,
+   "performance": 2
+  },
+  "quirk": {
+   "nome": "Quirk heroico",
+   "tipo": "emissor",
+   "descricao": "Quirk de combate de um pro mediano.",
+   "maestria": 4,
+   "efeitos": [
+    {
+     "tipo": "dano",
+     "rank": 4
+    },
+    {
+     "tipo": "mobilidade",
+     "rank": 2
+    }
+   ],
+   "drawbacks": [
+    {
+     "tipo": "estamina",
+     "rank": 1
+    }
+   ]
+  },
+  "personalidade": {
+   "tracos": [
+    "profissional",
+    "preocupado com a imagem",
+    "não tem tempo para crianças"
+   ]
+  },
+  "xp_recompensa": 100
+ }
+]

@@ -1,0 +1,22 @@
+[
+  {"id": "kit_primeiros_socorros", "nome": "Kit de primeiros socorros", "tipo": "consumivel", "preco": 1500, "loja": ["konbini", "farmacia"], "uso": {"cura": "1d8+2", "remove_cond": "sangrando"}, "descricao": "Cura 1d8+2 e estanca sangramento."},
+  {"id": "bebida_energetica", "nome": "Bebida energética", "tipo": "consumivel", "preco": 250, "loja": ["konbini"], "uso": {"estamina": "1d6", "fadiga": -10}, "descricao": "+1d6 estamina, -10 fadiga."},
+  {"id": "onigiri", "nome": "Onigiri", "tipo": "consumivel", "preco": 150, "loja": ["konbini"], "uso": {"estamina": "1d4"}, "descricao": "+1d4 estamina."},
+  {"id": "analgesico", "nome": "Analgésico", "tipo": "consumivel", "preco": 600, "loja": ["farmacia", "konbini"], "uso": {"remove_cond": "dolorido"}, "descricao": "Remove 'dolorido'."},
+  {"id": "pomada_queimadura", "nome": "Pomada de queimadura", "tipo": "consumivel", "preco": 900, "loja": ["farmacia"], "uso": {"cura": "1d4", "remove_cond": "em_chamas"}, "descricao": "Remove 'em chamas', cura 1d4."},
+  {"id": "tenis_corrida", "nome": "Tênis de corrida", "tipo": "equipamento", "preco": 9000, "loja": ["comercio", "loja_esportes"], "bonus": {"pericia:atletismo": 1}, "descricao": "+1 Atletismo."},
+  {"id": "luvas_boxe", "nome": "Luvas de boxe", "tipo": "equipamento", "preco": 6000, "loja": ["loja_esportes", "treino"], "bonus": {"pericia:luta": 1}, "descricao": "+1 Luta."},
+  {"id": "caderno_analises", "nome": "Caderno de análises de quirks", "tipo": "equipamento", "preco": 300, "loja": ["konbini", "comercio"], "bonus": {"pericia:conhecimento_quirks": 1}, "descricao": "+1 Conhecimento de Quirks."},
+  {"id": "celular_velho", "nome": "Celular usado", "tipo": "equipamento", "preco": 15000, "loja": ["comercio"], "bonus": {"pericia:investigacao": 1}, "descricao": "+1 Investigação (fóruns, câmeras, mapas)."},
+  {"id": "bastao_retratil", "nome": "Bastão retrátil", "tipo": "arma", "preco": 12000, "loja": ["mercado_negro", "loja_esportes"], "dano": "1d6", "descricao": "Dano 1d6. Porte em público chama atenção da polícia."},
+  {"id": "faca", "nome": "Faca", "tipo": "arma", "preco": 3000, "loja": ["mercado_negro", "comercio"], "dano": "1d6", "descricao": "Dano 1d6. Aspirante a herói com faca vira manchete ruim."},
+  {"id": "spray_pimenta", "nome": "Spray de pimenta", "tipo": "consumivel", "preco": 2500, "loja": ["comercio", "farmacia"], "uso": {}, "descricao": "Narrativo: alvo faz VIG CD 13 ou fica 'cego' 1 rodada (use cond add)."},
+  {"id": "mascara_vigilante", "nome": "Máscara improvisada", "tipo": "equipamento", "preco": 800, "loja": ["comercio", "konbini"], "bonus": {"pericia:intimidacao": 1}, "descricao": "Esconde a identidade: feitos mascarados não aumentam a relevância do seu nome civil (registre com news deed sem nome)."},
+  {"id": "pesos_tornozelo", "nome": "Pesos de tornozelo", "tipo": "equipamento", "preco": 4000, "loja": ["loja_esportes", "treino"], "bonus": {"estamina_max": 1}, "descricao": "+1 estamina máxima."},
+  {"id": "manual_lei_heroica", "nome": "Manual da Lei Heroica (ed. estudante)", "tipo": "equipamento", "preco": 2800, "loja": ["comercio", "escola"], "bonus": {"pericia:lei_heroica": 2}, "descricao": "+2 Lei Heroica."},
+  {"id": "simulado_ua", "nome": "Apostila de simulados da U.A.", "tipo": "equipamento", "preco": 4500, "loja": ["comercio", "escola"], "bonus": {"pericia:investigacao": 1}, "descricao": "+1 Investigação (ajuda na prova escrita)."},
+  {"id": "uniforme_suporte_basico", "nome": "Traje de suporte básico", "tipo": "suporte", "preco": 80000, "loja": ["suporte"], "bonus": {"defesa": 1, "rd": 1}, "descricao": "+1 Defesa, +1 RD. Uso em público sem licença é irregular."},
+  {"id": "luvas_suporte_impacto", "nome": "Luvas de absorção de impacto", "tipo": "suporte", "preco": 45000, "loja": ["suporte", "mercado_negro"], "bonus": {"sobrecarga_limite": 2}, "descricao": "+2 limite de sobrecarga (protege o corpo do próprio quirk)."},
+  {"id": "trigger", "nome": "Trigger (droga de amplificação)", "tipo": "consumivel", "preco": 30000, "loja": ["mercado_negro"], "uso": {"estamina": "2d6", "fadiga": 20}, "descricao": "Ilegal. Amplifica o quirk (mestre: permita push +2 sem PU nesta cena) e destrói corpo e mente. Infâmia se descoberto."},
+  {"id": "passe_trem_mensal", "nome": "Passe mensal de trem", "tipo": "equipamento", "preco": 6000, "loja": ["estacao"], "descricao": "Narrativo: viagens na rede de Musutafu não custam ienes."}
+]
